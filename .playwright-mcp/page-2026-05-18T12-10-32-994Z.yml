@@ -1,0 +1,473 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - complementary [ref=e11]:
+      - link "publisher-logo" [ref=e13] [cursor=pointer]:
+        - /url: /v2/home
+        - img "publisher-logo" [ref=e14]
+      - generic [ref=e15]:
+        - link "Home" [ref=e16] [cursor=pointer]:
+          - /url: /v2
+          - img [ref=e17]
+          - paragraph [ref=e20]: Home
+        - generic [ref=e21]:
+          - paragraph [ref=e23]: Content Creation
+          - generic [ref=e24]:
+            - link "Posts" [ref=e25] [cursor=pointer]:
+              - /url: /v2/posts/published?content=true
+              - img [ref=e26]
+              - paragraph [ref=e29]: Posts
+              - img [ref=e31]
+            - link "Featured Posts" [ref=e33] [cursor=pointer]:
+              - /url: /v2/posts/featured
+              - img [ref=e34]
+              - paragraph [ref=e36]: Featured Posts
+            - link "Media Library" [ref=e37] [cursor=pointer]:
+              - /url: /v2/media
+              - img [ref=e38]
+              - paragraph [ref=e43]: Media Library
+            - link "Categories" [ref=e44] [cursor=pointer]:
+              - /url: /v2/categories
+              - img [ref=e45]
+              - paragraph [ref=e49]: Categories
+            - link "Tags" [ref=e50] [cursor=pointer]:
+              - /url: /v2/tags
+              - img [ref=e51]
+              - paragraph [ref=e55]: Tags
+        - button "right Content distribution" [ref=e58] [cursor=pointer]:
+          - img "right" [ref=e60]:
+            - img [ref=e61]
+          - generic [ref=e64]: Content distribution
+        - button "right Content analytics" [ref=e67] [cursor=pointer]:
+          - img "right" [ref=e69]:
+            - img [ref=e70]
+          - generic [ref=e73]: Content analytics
+        - generic [ref=e75]:
+          - link "Team" [ref=e76] [cursor=pointer]:
+            - /url: /v2/team-members
+            - img [ref=e77]
+            - paragraph [ref=e82]: Team
+          - link "Configuration" [ref=e83] [cursor=pointer]:
+            - /url: /v2/configurations
+            - img [ref=e84]
+            - paragraph [ref=e85]: Configuration
+          - link "Settings" [ref=e86] [cursor=pointer]:
+            - /url: /v2/settings
+            - img [ref=e87]
+            - paragraph [ref=e90]: Settings
+      - generic [ref=e92]:
+        - button "Collapse" [ref=e93] [cursor=pointer]:
+          - img [ref=e94]
+        - link "View Website" [ref=e96] [cursor=pointer]:
+          - /url: https://otv-khabar-beta.publive.io
+          - img [ref=e97]
+          - paragraph [ref=e101]: View Website
+    - generic:
+      - link "Published" [ref=e102] [cursor=pointer]:
+        - /url: /v2/posts/published?content=true
+        - text: All Posts
+      - generic:
+        - heading "Private View" [level=6] [ref=e103]
+        - link "Created by me" [ref=e104] [cursor=pointer]:
+          - /url: /v2/posts/published?pvt=true&mid=53429&mname=Vanshika
+          - text: Created by me
+      - generic:
+        - heading "Content Type" [level=6] [ref=e106]
+        - generic [ref=e107]:
+          - link "Article" [ref=e108] [cursor=pointer]:
+            - /url: /v2/posts/published?page_type=Article&ptype=Article&create=article
+            - img [ref=e109]
+            - text: Article
+          - link "Article" [ref=e112] [cursor=pointer]:
+            - /url: /v2/posts/article/create
+            - img [ref=e113]
+        - generic [ref=e115]:
+          - link "Video" [ref=e116] [cursor=pointer]:
+            - /url: /v2/posts/published?page_type=Video&ptype=Video&create=video
+            - img [ref=e117]
+            - text: Video
+          - link "Video" [ref=e121] [cursor=pointer]:
+            - /url: /v2/posts/video/create
+            - img [ref=e122]
+        - generic [ref=e124]:
+          - link "Web Story" [ref=e125] [cursor=pointer]:
+            - /url: /v2/posts/published?page_type=Web Story&ptype=Web Story&create=web-story
+            - img [ref=e126]
+            - text: Web Story
+          - link "Web Story" [ref=e128] [cursor=pointer]:
+            - /url: /v2/posts/web-story/create
+            - img [ref=e129]
+        - generic [ref=e131]:
+          - link "Photo Gallery" [ref=e132] [cursor=pointer]:
+            - /url: /v2/posts/published?page_type=Gallery&ptype=Gallery&create=gallery
+            - img [ref=e133]
+            - text: Photo Gallery
+          - link "Photo Gallery" [ref=e135] [cursor=pointer]:
+            - /url: /v2/posts/gallery/create
+            - img [ref=e136]
+        - generic [ref=e138]:
+          - link "Live Blog" [ref=e139] [cursor=pointer]:
+            - /url: /v2/posts/published?page_type=LiveBlog&ptype=LiveBlog&create=live-blog
+            - img [ref=e140]
+            - text: Live Blog
+          - link "Live Blog" [ref=e146] [cursor=pointer]:
+            - /url: /v2/posts/live-blog/create
+            - img [ref=e147]
+        - generic [ref=e149]:
+          - link "Custom Content" [ref=e150] [cursor=pointer]:
+            - /url: /v2/posts/published?page_type=CustomPage&ptype=CustomPage&create=custom-page
+            - img [ref=e151]
+            - text: Custom Content
+          - button "Create" [ref=e162] [cursor=pointer]:
+            - img [ref=e163]
+      - generic:
+        - generic [ref=e165]:
+          - link "geography" [ref=e166] [cursor=pointer]:
+            - /url: /v2/posts/published/geographies?page_type=geography&create=geography
+            - img [ref=e167]
+            - generic [ref=e170]: geography
+          - link "geography" [ref=e171] [cursor=pointer]:
+            - /url: /v2/posts/entity/geographies/geography/create
+            - img [ref=e172]
+        - generic [ref=e173]:
+          - link "horoscope" [ref=e174] [cursor=pointer]:
+            - /url: /v2/posts/published/horoscopes?page_type=horoscope&create=horoscope
+            - img [ref=e175]
+            - generic [ref=e178]: horoscope
+          - link "horoscope" [ref=e179] [cursor=pointer]:
+            - /url: /v2/posts/entity/horoscopes/horoscope/create
+            - img [ref=e180]
+        - generic [ref=e181]:
+          - link "Horoscope Collection" [ref=e182] [cursor=pointer]:
+            - /url: /v2/posts/published/astrospeak?page_type=Horoscope Collection&create=astrology
+            - img [ref=e183]
+            - generic [ref=e186]: Horoscope Collection
+          - link "Horoscope Collection" [ref=e187] [cursor=pointer]:
+            - /url: /v2/posts/entity/astrospeak/astrology/create
+            - img [ref=e188]
+        - generic [ref=e189]:
+          - link "Breaking News" [ref=e190] [cursor=pointer]:
+            - /url: /v2/posts/published/news_updates?page_type=Breaking News&create=news_update
+            - img [ref=e191]
+            - generic [ref=e194]: Breaking News
+          - link "Breaking News" [ref=e195] [cursor=pointer]:
+            - /url: /v2/posts/entity/news_updates/news_update/create
+            - img [ref=e196]
+        - generic [ref=e197]:
+          - link "Curated Lists" [ref=e198] [cursor=pointer]:
+            - /url: /v2/posts/published/curated_lists?page_type=Curated Lists&create=curated_list
+            - img [ref=e199]
+            - generic [ref=e202]: Curated Lists
+          - link "Curated Lists" [ref=e203] [cursor=pointer]:
+            - /url: /v2/posts/entity/curated_lists/curated_list/create
+            - img [ref=e204]
+        - generic [ref=e205]:
+          - link "Horoscope Collections" [ref=e206] [cursor=pointer]:
+            - /url: /v2/posts/published/astros?page_type=Horoscope Collections&create=astro
+            - img [ref=e207]
+            - generic [ref=e210]: Horoscope Collections
+          - link "Horoscope Collections" [ref=e211] [cursor=pointer]:
+            - /url: /v2/posts/entity/astros/astro/create
+            - img [ref=e212]
+    - main [ref=e213]:
+      - generic [ref=e215]:
+        - button "OdishaTv - Khabar OdishaTv - Khabar" [ref=e216] [cursor=pointer]:
+          - img "OdishaTv - Khabar" [ref=e217]
+          - paragraph [ref=e218]: OdishaTv - Khabar
+        - separator [ref=e219]
+        - generic [ref=e220]:
+          - button "Quick Create" [ref=e221] [cursor=pointer]:
+            - img [ref=e223]
+          - link "configurations" [ref=e225] [cursor=pointer]:
+            - /url: /v2/configurations
+            - img [ref=e226]
+          - button "profile" [ref=e229] [cursor=pointer]:
+            - img [ref=e232]
+          - button "Switch to dark mode" [ref=e236] [cursor=pointer]:
+            - img [ref=e237]
+            - img [ref=e243]
+      - generic [ref=e407]:
+        - generic [ref=e410]:
+          - heading "Team Members" [level=3] [ref=e411]:
+            - generic [ref=e412]: Team Members
+          - link "Add Team Member" [ref=e414] [cursor=pointer]:
+            - /url: /v2/team-members/create
+            - button "Add Team Member" [ref=e415]:
+              - generic [ref=e416]: Add Team Member
+        - generic [ref=e418]:
+          - tablist [ref=e419]:
+            - generic [ref=e421]:
+              - tab "Members" [selected] [ref=e423] [cursor=pointer]
+              - tab "Roles and Permission" [ref=e425] [cursor=pointer]
+          - generic:
+            - generic:
+              - tabpanel "Members"
+      - generic [ref=e427]:
+        - alert [ref=e429]:
+          - img "exclamation-circle" [ref=e430]:
+            - img [ref=e431]
+          - generic [ref=e435]:
+            - generic [ref=e436]: Enforce MFA for all members. Users must set up MFA on next login. To undo, disable MFA for each user individually.
+            - button "Enforce MFA" [ref=e437] [cursor=pointer]:
+              - img [ref=e438]
+              - generic [ref=e440]: Enforce MFA
+        - generic [ref=e441]:
+          - heading "198 Members Listed" [level=3] [ref=e445]
+          - generic [ref=e446]:
+            - generic [ref=e448]:
+              - textbox "Search here..." [ref=e449]
+              - button [ref=e450] [cursor=pointer]:
+                - img [ref=e452]
+            - generic [ref=e455] [cursor=pointer]:
+              - generic [ref=e456]:
+                - combobox [ref=e460]
+                - generic: Select MFA
+              - generic:
+                - img:
+                  - img
+            - generic [ref=e461] [cursor=pointer]:
+              - generic [ref=e462]:
+                - combobox [ref=e466]
+                - generic: All Roles
+              - generic:
+                - img:
+                  - img
+          - generic [ref=e470]:
+            - table [ref=e474]:
+              - rowgroup [ref=e477]:
+                - row "Select all ID Name Email Role MFA Status Updated At Actions" [ref=e478]:
+                  - columnheader "Select all" [ref=e479]:
+                    - checkbox "Select all" [ref=e483] [cursor=pointer]
+                  - columnheader "ID" [ref=e485]
+                  - columnheader "Name" [ref=e486]
+                  - columnheader "Email" [ref=e487]
+                  - columnheader "Role" [ref=e488]
+                  - columnheader "MFA Status" [ref=e489]
+                  - columnheader "Updated At" [ref=e490]
+                  - columnheader "Actions" [ref=e491]
+              - rowgroup [ref=e492]:
+                - row "1 doraemon Invite In Progress doraemon@thepublive.com Editor Disabled 18 May 2026 17:40" [ref=e493]:
+                  - cell [ref=e494]:
+                    - checkbox [ref=e497] [cursor=pointer]
+                  - cell "1" [ref=e499]
+                  - cell "doraemon Invite In Progress" [ref=e500]:
+                    - generic [ref=e501]:
+                      - generic [ref=e502]: doraemon
+                      - generic [ref=e503]: Invite In Progress
+                  - cell "doraemon@thepublive.com" [ref=e504]
+                  - cell "Editor" [ref=e505]
+                  - cell "Disabled" [ref=e506]:
+                    - generic [ref=e507]: Disabled
+                  - cell "18 May 2026 17:40" [ref=e508]
+                  - cell [ref=e509]:
+                    - generic [ref=e510]:
+                      - link [ref=e511] [cursor=pointer]:
+                        - /url: /v2/team-members/edit/54946
+                        - img [ref=e512]
+                      - button [ref=e514] [cursor=pointer]:
+                        - img [ref=e516]
+                - row "2 amit@thepublive.com amit@thepublive.com Publive Super Admin Disabled 6 Apr 2026 15:15" [ref=e520]:
+                  - cell [ref=e521]:
+                    - generic [ref=e523]:
+                      - generic:
+                        - checkbox [disabled]
+                  - cell "2" [ref=e524]
+                  - cell "amit@thepublive.com" [ref=e525]:
+                    - generic [ref=e527]: amit@thepublive.com
+                  - cell "amit@thepublive.com" [ref=e528]
+                  - cell "Publive Super Admin" [ref=e529]
+                  - cell "Disabled" [ref=e530]:
+                    - generic [ref=e531]: Disabled
+                  - cell "6 Apr 2026 15:15" [ref=e532]
+                  - cell [ref=e533]:
+                    - generic [ref=e534]:
+                      - link [ref=e535] [cursor=pointer]:
+                        - /url: /v2/team-members/edit/53395
+                        - img [ref=e536]
+                      - button [ref=e538] [cursor=pointer]:
+                        - img [ref=e540]
+                - row "3 Invite In Progress api-user@thepublive.com API User Enabled NaN undefined NaN NaN:NaN" [ref=e544]:
+                  - cell [ref=e545]:
+                    - checkbox [ref=e548] [cursor=pointer]
+                  - cell "3" [ref=e550]
+                  - cell "Invite In Progress" [ref=e551]:
+                    - generic [ref=e553]: Invite In Progress
+                  - cell "api-user@thepublive.com" [ref=e554]
+                  - cell "API User" [ref=e555]
+                  - cell "Enabled" [ref=e556]:
+                    - generic [ref=e557]: Enabled
+                  - cell "NaN undefined NaN NaN:NaN" [ref=e558]
+                  - cell [ref=e559]:
+                    - generic [ref=e560]:
+                      - link [ref=e561] [cursor=pointer]:
+                        - /url: /v2/team-members/edit/46095
+                        - img [ref=e562]
+                      - button [ref=e564] [cursor=pointer]:
+                        - img [ref=e566]
+                - row "4 Vanshika vanshika@thepublive.com Publive Super Admin Disabled 2 Apr 2026 13:30" [ref=e570]:
+                  - cell [ref=e571]:
+                    - generic [ref=e573]:
+                      - generic:
+                        - checkbox [disabled]
+                  - cell "4" [ref=e574]
+                  - cell "Vanshika" [ref=e575]:
+                    - generic [ref=e577]: Vanshika
+                  - cell "vanshika@thepublive.com" [ref=e578]
+                  - cell "Publive Super Admin" [ref=e579]
+                  - cell "Disabled" [ref=e580]:
+                    - generic [ref=e581]: Disabled
+                  - cell "2 Apr 2026 13:30" [ref=e582]
+                  - cell [ref=e583]:
+                    - generic [ref=e584]:
+                      - link [ref=e585] [cursor=pointer]:
+                        - /url: /v2/team-members/edit/53429
+                        - img [ref=e586]
+                      - button [ref=e588] [cursor=pointer]:
+                        - img [ref=e590]
+                - row "5 isha@thepublive.com isha@thepublive.com Publive Super Admin Disabled 9 Mar 2026 17:05" [ref=e594]:
+                  - cell [ref=e595]:
+                    - generic [ref=e597]:
+                      - generic:
+                        - checkbox [disabled]
+                  - cell "5" [ref=e598]
+                  - cell "isha@thepublive.com" [ref=e599]:
+                    - generic [ref=e601]: isha@thepublive.com
+                  - cell "isha@thepublive.com" [ref=e602]
+                  - cell "Publive Super Admin" [ref=e603]
+                  - cell "Disabled" [ref=e604]:
+                    - generic [ref=e605]: Disabled
+                  - cell "9 Mar 2026 17:05" [ref=e606]
+                  - cell [ref=e607]:
+                    - generic [ref=e608]:
+                      - link [ref=e609] [cursor=pointer]:
+                        - /url: /v2/team-members/edit/47323
+                        - img [ref=e610]
+                      - button [ref=e612] [cursor=pointer]:
+                        - img [ref=e614]
+                - row "6 Invite In Progress api-user@thepublive.com API User Enabled NaN undefined NaN NaN:NaN" [ref=e618]:
+                  - cell [ref=e619]:
+                    - checkbox [ref=e622] [cursor=pointer]
+                  - cell "6" [ref=e624]
+                  - cell "Invite In Progress" [ref=e625]:
+                    - generic [ref=e627]: Invite In Progress
+                  - cell "api-user@thepublive.com" [ref=e628]
+                  - cell "API User" [ref=e629]
+                  - cell "Enabled" [ref=e630]:
+                    - generic [ref=e631]: Enabled
+                  - cell "NaN undefined NaN NaN:NaN" [ref=e632]
+                  - cell [ref=e633]:
+                    - generic [ref=e634]:
+                      - link [ref=e635] [cursor=pointer]:
+                        - /url: /v2/team-members/edit/46095
+                        - img [ref=e636]
+                      - button [ref=e638] [cursor=pointer]:
+                        - img [ref=e640]
+                - row "7 harshit@thepublive.com harshit@thepublive.com Publive Super Admin Disabled 15 Oct 2025 11:05" [ref=e644]:
+                  - cell [ref=e645]:
+                    - generic [ref=e647]:
+                      - generic:
+                        - checkbox [disabled]
+                  - cell "7" [ref=e648]
+                  - cell "harshit@thepublive.com" [ref=e649]:
+                    - generic [ref=e651]: harshit@thepublive.com
+                  - cell "harshit@thepublive.com" [ref=e652]
+                  - cell "Publive Super Admin" [ref=e653]
+                  - cell "Disabled" [ref=e654]:
+                    - generic [ref=e655]: Disabled
+                  - cell "15 Oct 2025 11:05" [ref=e656]
+                  - cell [ref=e657]:
+                    - generic [ref=e658]:
+                      - link [ref=e659] [cursor=pointer]:
+                        - /url: /v2/team-members/edit/45410
+                        - img [ref=e660]
+                      - button [ref=e662] [cursor=pointer]:
+                        - img [ref=e664]
+                - row "8 chaitanya@thepublive.com chaitanya@thepublive.com Publive Super Admin Disabled 15 Oct 2025 11:04" [ref=e668]:
+                  - cell [ref=e669]:
+                    - generic [ref=e671]:
+                      - generic:
+                        - checkbox [disabled]
+                  - cell "8" [ref=e672]
+                  - cell "chaitanya@thepublive.com" [ref=e673]:
+                    - generic [ref=e675]: chaitanya@thepublive.com
+                  - cell "chaitanya@thepublive.com" [ref=e676]
+                  - cell "Publive Super Admin" [ref=e677]
+                  - cell "Disabled" [ref=e678]:
+                    - generic [ref=e679]: Disabled
+                  - cell "15 Oct 2025 11:04" [ref=e680]
+                  - cell [ref=e681]:
+                    - generic [ref=e682]:
+                      - link [ref=e683] [cursor=pointer]:
+                        - /url: /v2/team-members/edit/37291
+                        - img [ref=e684]
+                      - button [ref=e686] [cursor=pointer]:
+                        - img [ref=e688]
+                - row "9 nitin@thepublive.com nitin@thepublive.com Publive Super Admin Disabled 15 Oct 2025 11:04" [ref=e692]:
+                  - cell [ref=e693]:
+                    - generic [ref=e695]:
+                      - generic:
+                        - checkbox [disabled]
+                  - cell "9" [ref=e696]
+                  - cell "nitin@thepublive.com" [ref=e697]:
+                    - generic [ref=e699]: nitin@thepublive.com
+                  - cell "nitin@thepublive.com" [ref=e700]
+                  - cell "Publive Super Admin" [ref=e701]
+                  - cell "Disabled" [ref=e702]:
+                    - generic [ref=e703]: Disabled
+                  - cell "15 Oct 2025 11:04" [ref=e704]
+                  - cell [ref=e705]:
+                    - generic [ref=e706]:
+                      - link [ref=e707] [cursor=pointer]:
+                        - /url: /v2/team-members/edit/45541
+                        - img [ref=e708]
+                      - button [ref=e710] [cursor=pointer]:
+                        - img [ref=e712]
+                - row "10 Kanishk kanishk@thepublive.com Publive Super Admin Disabled 11 Sep 2025 15:38" [ref=e716]:
+                  - cell [ref=e717]:
+                    - generic [ref=e719]:
+                      - generic:
+                        - checkbox [disabled]
+                  - cell "10" [ref=e720]
+                  - cell "Kanishk" [ref=e721]:
+                    - generic [ref=e723]: Kanishk
+                  - cell "kanishk@thepublive.com" [ref=e724]
+                  - cell "Publive Super Admin" [ref=e725]
+                  - cell "Disabled" [ref=e726]:
+                    - generic [ref=e727]: Disabled
+                  - cell "11 Sep 2025 15:38" [ref=e728]
+                  - cell [ref=e729]:
+                    - generic [ref=e730]:
+                      - link [ref=e731] [cursor=pointer]:
+                        - /url: /v2/team-members/edit/45409
+                        - img [ref=e732]
+                      - button [ref=e734] [cursor=pointer]:
+                        - img [ref=e736]
+            - list [ref=e740]:
+              - listitem "Previous Page" [ref=e741]:
+                - button "left" [disabled] [ref=e742]:
+                  - img "left" [ref=e743]:
+                    - img [ref=e744]
+              - listitem "1" [ref=e746] [cursor=pointer]:
+                - generic [ref=e747]: "1"
+              - listitem "2" [ref=e748] [cursor=pointer]:
+                - generic [ref=e749]: "2"
+              - listitem "3" [ref=e750] [cursor=pointer]:
+                - generic [ref=e751]: "3"
+              - listitem "Next 3 Pages" [ref=e752] [cursor=pointer]:
+                - generic [ref=e754]:
+                  - img "double-right" [ref=e755]:
+                    - img [ref=e756]
+                  - generic [ref=e758]: •••
+              - listitem "20" [ref=e759] [cursor=pointer]:
+                - generic [ref=e760]: "20"
+              - listitem "Next Page" [ref=e761] [cursor=pointer]:
+                - button "right" [ref=e762]:
+                  - img "right" [ref=e763]:
+                    - img [ref=e764]
+  - iframe [ref=e10]:
+    - generic [ref=f19e1] [cursor=pointer]:
+      - img "Help" [ref=f19e2]
+      - generic [ref=f19e4]: Help
+  - generic [ref=e767]:
+    - img "check-circle" [ref=e768]:
+      - img [ref=e769]
+    - text: doraemon has been added as an Editor, ask them to check their email and log in to access the dashboard.

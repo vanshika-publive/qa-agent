@@ -1,0 +1,370 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - complementary [ref=e77]:
+      - link "publisher-logo" [ref=e79] [cursor=pointer]:
+        - /url: /v2/home
+        - img "publisher-logo" [ref=e80]
+      - generic [ref=e81]:
+        - link "Home" [ref=e82] [cursor=pointer]:
+          - /url: /v2
+          - img [ref=e83]
+          - paragraph [ref=e86]: Home
+        - generic [ref=e87]:
+          - paragraph [ref=e89]: Content Creation
+          - generic [ref=e90]:
+            - link "Posts" [ref=e91] [cursor=pointer]:
+              - /url: /v2/posts/published?content=true
+              - img [ref=e92]
+              - paragraph [ref=e95]: Posts
+              - img [ref=e97]
+            - link "Featured Posts" [ref=e99] [cursor=pointer]:
+              - /url: /v2/posts/featured
+              - img [ref=e100]
+              - paragraph [ref=e102]: Featured Posts
+            - link "Media Library" [ref=e103] [cursor=pointer]:
+              - /url: /v2/media
+              - img [ref=e104]
+              - paragraph [ref=e109]: Media Library
+            - link "Categories" [ref=e110] [cursor=pointer]:
+              - /url: /v2/categories
+              - img [ref=e111]
+              - paragraph [ref=e115]: Categories
+            - link "Tags" [ref=e116] [cursor=pointer]:
+              - /url: /v2/tags
+              - img [ref=e117]
+              - paragraph [ref=e121]: Tags
+        - button "right Content distribution" [ref=e124] [cursor=pointer]:
+          - img "right" [ref=e126]:
+            - img [ref=e127]
+          - generic [ref=e130]: Content distribution
+        - button "right Content analytics" [ref=e133] [cursor=pointer]:
+          - img "right" [ref=e135]:
+            - img [ref=e136]
+          - generic [ref=e139]: Content analytics
+        - generic [ref=e141]:
+          - link "Team" [ref=e142] [cursor=pointer]:
+            - /url: /v2/team-members
+            - img [ref=e143]
+            - paragraph [ref=e148]: Team
+          - link "Configuration" [ref=e149] [cursor=pointer]:
+            - /url: /v2/configurations
+            - img [ref=e150]
+            - paragraph [ref=e151]: Configuration
+          - link "Settings" [ref=e152] [cursor=pointer]:
+            - /url: /v2/settings
+            - img [ref=e153]
+            - paragraph [ref=e156]: Settings
+      - generic [ref=e158]:
+        - button "Collapse" [ref=e159] [cursor=pointer]:
+          - img [ref=e160]
+        - link "View Website" [ref=e162] [cursor=pointer]:
+          - /url: https://otv-khabar-beta.publive.io
+          - img [ref=e163]
+          - paragraph [ref=e167]: View Website
+    - generic:
+      - link "Published" [ref=e168] [cursor=pointer]:
+        - /url: /v2/posts/published?content=true
+        - text: All Posts
+      - generic:
+        - heading "Private View" [level=6] [ref=e169]
+        - link "Created by me" [ref=e170] [cursor=pointer]:
+          - /url: /v2/posts/published?pvt=true&mid=53429&mname=Vanshika
+          - text: Created by me
+      - generic:
+        - heading "Content Type" [level=6] [ref=e172]
+        - generic [ref=e173]:
+          - link "Article" [ref=e174] [cursor=pointer]:
+            - /url: /v2/posts/published?page_type=Article&ptype=Article&create=article
+            - img [ref=e175]
+            - text: Article
+          - link "Article" [ref=e178] [cursor=pointer]:
+            - /url: /v2/posts/article/create
+            - img [ref=e179]
+        - generic [ref=e181]:
+          - link "Video" [ref=e182] [cursor=pointer]:
+            - /url: /v2/posts/published?page_type=Video&ptype=Video&create=video
+            - img [ref=e183]
+            - text: Video
+          - link "Video" [ref=e187] [cursor=pointer]:
+            - /url: /v2/posts/video/create
+            - img [ref=e188]
+        - generic [ref=e190]:
+          - link "Web Story" [ref=e191] [cursor=pointer]:
+            - /url: /v2/posts/published?page_type=Web Story&ptype=Web Story&create=web-story
+            - img [ref=e192]
+            - text: Web Story
+          - link "Web Story" [ref=e194] [cursor=pointer]:
+            - /url: /v2/posts/web-story/create
+            - img [ref=e195]
+        - generic [ref=e197]:
+          - link "Photo Gallery" [ref=e198] [cursor=pointer]:
+            - /url: /v2/posts/published?page_type=Gallery&ptype=Gallery&create=gallery
+            - img [ref=e199]
+            - text: Photo Gallery
+          - link "Photo Gallery" [ref=e201] [cursor=pointer]:
+            - /url: /v2/posts/gallery/create
+            - img [ref=e202]
+        - generic [ref=e204]:
+          - link "Live Blog" [ref=e205] [cursor=pointer]:
+            - /url: /v2/posts/published?page_type=LiveBlog&ptype=LiveBlog&create=live-blog
+            - img [ref=e206]
+            - text: Live Blog
+          - link "Live Blog" [ref=e212] [cursor=pointer]:
+            - /url: /v2/posts/live-blog/create
+            - img [ref=e213]
+        - generic [ref=e215]:
+          - link "Custom Content" [ref=e216] [cursor=pointer]:
+            - /url: /v2/posts/published?page_type=CustomPage&ptype=CustomPage&create=custom-page
+            - img [ref=e217]
+            - text: Custom Content
+          - button "Create" [ref=e228] [cursor=pointer]:
+            - img [ref=e229]
+      - generic:
+        - generic [ref=e231]:
+          - link "geography" [ref=e232] [cursor=pointer]:
+            - /url: /v2/posts/published/geographies?page_type=geography&create=geography
+            - img [ref=e233]
+            - generic [ref=e236]: geography
+          - link "geography" [ref=e237] [cursor=pointer]:
+            - /url: /v2/posts/entity/geographies/geography/create
+            - img [ref=e238]
+        - generic [ref=e239]:
+          - link "horoscope" [ref=e240] [cursor=pointer]:
+            - /url: /v2/posts/published/horoscopes?page_type=horoscope&create=horoscope
+            - img [ref=e241]
+            - generic [ref=e244]: horoscope
+          - link "horoscope" [ref=e245] [cursor=pointer]:
+            - /url: /v2/posts/entity/horoscopes/horoscope/create
+            - img [ref=e246]
+        - generic [ref=e247]:
+          - link "Horoscope Collection" [ref=e248] [cursor=pointer]:
+            - /url: /v2/posts/published/astrospeak?page_type=Horoscope Collection&create=astrology
+            - img [ref=e249]
+            - generic [ref=e252]: Horoscope Collection
+          - link "Horoscope Collection" [ref=e253] [cursor=pointer]:
+            - /url: /v2/posts/entity/astrospeak/astrology/create
+            - img [ref=e254]
+        - generic [ref=e255]:
+          - link "Breaking News" [ref=e256] [cursor=pointer]:
+            - /url: /v2/posts/published/news_updates?page_type=Breaking News&create=news_update
+            - img [ref=e257]
+            - generic [ref=e260]: Breaking News
+          - link "Breaking News" [ref=e261] [cursor=pointer]:
+            - /url: /v2/posts/entity/news_updates/news_update/create
+            - img [ref=e262]
+        - generic [ref=e263]:
+          - link "Curated Lists" [ref=e264] [cursor=pointer]:
+            - /url: /v2/posts/published/curated_lists?page_type=Curated Lists&create=curated_list
+            - img [ref=e265]
+            - generic [ref=e268]: Curated Lists
+          - link "Curated Lists" [ref=e269] [cursor=pointer]:
+            - /url: /v2/posts/entity/curated_lists/curated_list/create
+            - img [ref=e270]
+        - generic [ref=e271]:
+          - link "Horoscope Collections" [ref=e272] [cursor=pointer]:
+            - /url: /v2/posts/published/astros?page_type=Horoscope Collections&create=astro
+            - img [ref=e273]
+            - generic [ref=e276]: Horoscope Collections
+          - link "Horoscope Collections" [ref=e277] [cursor=pointer]:
+            - /url: /v2/posts/entity/astros/astro/create
+            - img [ref=e278]
+    - main [ref=e4]:
+      - generic [ref=e280]:
+        - button "OdishaTv - Khabar OdishaTv - Khabar" [ref=e281] [cursor=pointer]:
+          - img "OdishaTv - Khabar" [ref=e282]
+          - paragraph [ref=e283]: OdishaTv - Khabar
+        - separator [ref=e284]
+        - generic [ref=e285]:
+          - button "Quick Create" [ref=e286] [cursor=pointer]:
+            - img [ref=e288]
+          - link "configurations" [ref=e290] [cursor=pointer]:
+            - /url: /v2/configurations
+            - img [ref=e291]
+          - button "profile" [ref=e294] [cursor=pointer]:
+            - img [ref=e297]
+          - button "Switch to dark mode" [ref=e301] [cursor=pointer]:
+            - img [ref=e302]
+            - img [ref=e308]
+      - generic [ref=e1065]:
+        - heading "Categories" [level=3] [ref=e1066]:
+          - generic [ref=e1067]: Categories
+        - button "Add New Category" [ref=e1069] [cursor=pointer]:
+          - generic [ref=e1070]: Add New Category
+      - generic [ref=e1072]:
+        - generic [ref=e1075]:
+          - textbox "Search Category" [ref=e1076]
+          - button [ref=e1077] [cursor=pointer]:
+            - img [ref=e1079]
+        - generic [ref=e1085]:
+          - table [ref=e1089]:
+            - rowgroup [ref=e1091]:
+              - row "ID Name Slug Action" [ref=e1092]:
+                - columnheader "ID" [ref=e1093]
+                - columnheader "Name" [ref=e1094] [cursor=pointer]:
+                  - generic [ref=e1095]:
+                    - generic [ref=e1096]: Name
+                    - generic [ref=e1098]:
+                      - img [ref=e1099]:
+                        - img [ref=e1100]
+                      - img [ref=e1102]:
+                        - img [ref=e1103]
+                - columnheader "Slug" [ref=e1105] [cursor=pointer]:
+                  - generic [ref=e1106]:
+                    - generic [ref=e1107]: Slug
+                    - generic [ref=e1109]:
+                      - img [ref=e1110]:
+                        - img [ref=e1111]
+                      - img [ref=e1113]:
+                        - img [ref=e1114]
+                - columnheader "Action" [ref=e1116]
+            - rowgroup [ref=e1117]:
+              - row "1 PW Test Category 20260518 pw-test-category-20260518" [ref=e1118]:
+                - cell "1" [ref=e1119]
+                - cell "PW Test Category 20260518" [ref=e1120]
+                - cell "pw-test-category-20260518" [ref=e1121]
+                - cell [ref=e1122]:
+                  - generic [ref=e1123]:
+                    - button "Edit" [ref=e1124] [cursor=pointer]:
+                      - img [ref=e1126]
+                    - button "Edit Permalink" [ref=e1129] [cursor=pointer]:
+                      - img [ref=e1131]
+                    - button "Delete" [ref=e1136] [cursor=pointer]:
+                      - img [ref=e1138]
+              - row "2 My API Created Post(1) my-api-created-post1" [ref=e1141]:
+                - cell "2" [ref=e1142]
+                - cell "My API Created Post(1)" [ref=e1143]
+                - cell "my-api-created-post1" [ref=e1144]
+                - cell [ref=e1145]:
+                  - generic [ref=e1146]:
+                    - button "Edit" [ref=e1147] [cursor=pointer]:
+                      - img [ref=e1149]
+                    - button "Edit Permalink" [ref=e1152] [cursor=pointer]:
+                      - img [ref=e1154]
+                    - button "Delete" [ref=e1159] [cursor=pointer]:
+                      - img [ref=e1161]
+              - row "3 My API Created Post my-api-created-post" [ref=e1164]:
+                - cell "3" [ref=e1165]
+                - cell "My API Created Post" [ref=e1166]
+                - cell "my-api-created-post" [ref=e1167]
+                - cell [ref=e1168]:
+                  - generic [ref=e1169]:
+                    - button "Edit" [ref=e1170] [cursor=pointer]:
+                      - img [ref=e1172]
+                    - button "Edit Permalink" [ref=e1175] [cursor=pointer]:
+                      - img [ref=e1177]
+                    - button "Delete" [ref=e1182] [cursor=pointer]:
+                      - img [ref=e1184]
+              - row "4 COVID-19 covid-19" [ref=e1187]:
+                - cell "4" [ref=e1188]
+                - cell "COVID-19" [ref=e1189]
+                - cell "covid-19" [ref=e1190]
+                - cell [ref=e1191]:
+                  - generic [ref=e1192]:
+                    - button "Edit" [ref=e1193] [cursor=pointer]:
+                      - img [ref=e1195]
+                    - button "Edit Permalink" [ref=e1198] [cursor=pointer]:
+                      - img [ref=e1200]
+                    - button "Delete" [ref=e1205] [cursor=pointer]:
+                      - img [ref=e1207]
+              - row "5 Literature & Culture literature-culture" [ref=e1210]:
+                - cell "5" [ref=e1211]
+                - cell "Literature & Culture" [ref=e1212]
+                - cell "literature-culture" [ref=e1213]
+                - cell [ref=e1214]:
+                  - generic [ref=e1215]:
+                    - button "Edit" [ref=e1216] [cursor=pointer]:
+                      - img [ref=e1218]
+                    - button "Edit Permalink" [ref=e1221] [cursor=pointer]:
+                      - img [ref=e1223]
+                    - button "Delete" [ref=e1228] [cursor=pointer]:
+                      - img [ref=e1230]
+              - row "6 News Fuse otv-shows/news-fuse" [ref=e1233]:
+                - cell "6" [ref=e1234]
+                - cell "News Fuse" [ref=e1235]
+                - cell "otv-shows/news-fuse" [ref=e1236]
+                - cell [ref=e1237]:
+                  - generic [ref=e1238]:
+                    - button "Edit" [ref=e1239] [cursor=pointer]:
+                      - img [ref=e1241]
+                    - button "Edit Permalink" [ref=e1244] [cursor=pointer]:
+                      - img [ref=e1246]
+                    - button "Delete" [ref=e1251] [cursor=pointer]:
+                      - img [ref=e1253]
+              - row "7 Miscellaneous miscellaneous" [ref=e1256]:
+                - cell "7" [ref=e1257]
+                - cell "Miscellaneous" [ref=e1258]
+                - cell "miscellaneous" [ref=e1259]
+                - cell [ref=e1260]:
+                  - generic [ref=e1261]:
+                    - button "Edit" [ref=e1262] [cursor=pointer]:
+                      - img [ref=e1264]
+                    - button "Edit Permalink" [ref=e1267] [cursor=pointer]:
+                      - img [ref=e1269]
+                    - button "Delete" [ref=e1274] [cursor=pointer]:
+                      - img [ref=e1276]
+              - row "8 Business business" [ref=e1279]:
+                - cell "8" [ref=e1280]
+                - cell "Business" [ref=e1281]
+                - cell "business" [ref=e1282]
+                - cell [ref=e1283]:
+                  - generic [ref=e1284]:
+                    - button "Edit" [ref=e1285] [cursor=pointer]:
+                      - img [ref=e1287]
+                    - button "Edit Permalink" [ref=e1290] [cursor=pointer]:
+                      - img [ref=e1292]
+                    - button "Delete" [ref=e1297] [cursor=pointer]:
+                      - img [ref=e1299]
+              - row "9 Sports sports" [ref=e1302]:
+                - cell "9" [ref=e1303]
+                - cell "Sports" [ref=e1304]
+                - cell "sports" [ref=e1305]
+                - cell [ref=e1306]:
+                  - generic [ref=e1307]:
+                    - button "Edit" [ref=e1308] [cursor=pointer]:
+                      - img [ref=e1310]
+                    - button "Edit Permalink" [ref=e1313] [cursor=pointer]:
+                      - img [ref=e1315]
+                    - button "Delete" [ref=e1320] [cursor=pointer]:
+                      - img [ref=e1322]
+              - row "10 Photo Gallery photo-gallery" [ref=e1325]:
+                - cell "10" [ref=e1326]
+                - cell "Photo Gallery" [ref=e1327]
+                - cell "photo-gallery" [ref=e1328]
+                - cell [ref=e1329]:
+                  - generic [ref=e1330]:
+                    - button "Edit" [ref=e1331] [cursor=pointer]:
+                      - img [ref=e1333]
+                    - button "Edit Permalink" [ref=e1336] [cursor=pointer]:
+                      - img [ref=e1338]
+                    - button "Delete" [ref=e1343] [cursor=pointer]:
+                      - img [ref=e1345]
+          - list [ref=e1348]:
+            - listitem "Previous Page" [ref=e1349]:
+              - button "left" [disabled] [ref=e1350]:
+                - img "left" [ref=e1351]:
+                  - img [ref=e1352]
+            - listitem "1" [ref=e1354] [cursor=pointer]:
+              - generic [ref=e1355]: "1"
+            - listitem "2" [ref=e1356] [cursor=pointer]:
+              - generic [ref=e1357]: "2"
+            - listitem "3" [ref=e1358] [cursor=pointer]:
+              - generic [ref=e1359]: "3"
+            - listitem "Next 3 Pages" [ref=e1360] [cursor=pointer]:
+              - generic [ref=e1362]:
+                - img "double-right" [ref=e1363]:
+                  - img [ref=e1364]
+                - generic [ref=e1366]: •••
+            - listitem "9" [ref=e1367] [cursor=pointer]:
+              - generic [ref=e1368]: "9"
+            - listitem "Next Page" [ref=e1369] [cursor=pointer]:
+              - button "right" [ref=e1370]:
+                - img "right" [ref=e1371]:
+                  - img [ref=e1372]
+  - iframe [ref=e75]:
+    - generic [ref=f4e1] [cursor=pointer]:
+      - img "Help" [ref=f4e2]
+      - generic [ref=f4e4]: Help
+  - generic [ref=e1375]:
+    - img "check-circle" [ref=e1376]:
+      - img [ref=e1377]
+    - text: Category Saved Successfully!

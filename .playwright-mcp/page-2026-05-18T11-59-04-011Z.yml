@@ -1,0 +1,298 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - complementary [ref=e77]:
+      - link "publisher-logo" [ref=e79] [cursor=pointer]:
+        - /url: /v2/home
+        - img "publisher-logo" [ref=e80]
+      - generic [ref=e81]:
+        - link "Home" [ref=e82] [cursor=pointer]:
+          - /url: /v2
+          - img [ref=e83]
+          - paragraph [ref=e86]: Home
+        - generic [ref=e87]:
+          - paragraph [ref=e89]: Content Creation
+          - generic [ref=e90]:
+            - link "Posts" [ref=e91] [cursor=pointer]:
+              - /url: /v2/posts/published?content=true
+              - img [ref=e92]
+              - paragraph [ref=e95]: Posts
+              - img [ref=e97]
+            - link "Featured Posts" [ref=e99] [cursor=pointer]:
+              - /url: /v2/posts/featured
+              - img [ref=e100]
+              - paragraph [ref=e102]: Featured Posts
+            - link "Media Library" [ref=e103] [cursor=pointer]:
+              - /url: /v2/media
+              - img [ref=e104]
+              - paragraph [ref=e109]: Media Library
+            - link "Categories" [ref=e110] [cursor=pointer]:
+              - /url: /v2/categories
+              - img [ref=e111]
+              - paragraph [ref=e115]: Categories
+            - link "Tags" [ref=e116] [cursor=pointer]:
+              - /url: /v2/tags
+              - img [ref=e117]
+              - paragraph [ref=e121]: Tags
+        - button "right Content distribution" [ref=e124] [cursor=pointer]:
+          - img "right" [ref=e126]:
+            - img [ref=e127]
+          - generic [ref=e130]: Content distribution
+        - button "right Content analytics" [ref=e133] [cursor=pointer]:
+          - img "right" [ref=e135]:
+            - img [ref=e136]
+          - generic [ref=e139]: Content analytics
+        - generic [ref=e141]:
+          - link "Team" [ref=e142] [cursor=pointer]:
+            - /url: /v2/team-members
+            - img [ref=e143]
+            - paragraph [ref=e148]: Team
+          - link "Configuration" [ref=e149] [cursor=pointer]:
+            - /url: /v2/configurations
+            - img [ref=e150]
+            - paragraph [ref=e151]: Configuration
+          - link "Settings" [ref=e152] [cursor=pointer]:
+            - /url: /v2/settings
+            - img [ref=e153]
+            - paragraph [ref=e156]: Settings
+      - generic [ref=e158]:
+        - button "Collapse" [ref=e159] [cursor=pointer]:
+          - img [ref=e160]
+        - link "View Website" [ref=e162] [cursor=pointer]:
+          - /url: https://otv-khabar-beta.publive.io
+          - img [ref=e163]
+          - paragraph [ref=e167]: View Website
+    - generic:
+      - link "Published" [ref=e168] [cursor=pointer]:
+        - /url: /v2/posts/published?content=true
+        - text: All Posts
+      - generic:
+        - heading "Private View" [level=6] [ref=e169]
+        - link "Created by me" [ref=e170] [cursor=pointer]:
+          - /url: /v2/posts/published?pvt=true&mid=53429&mname=Vanshika
+          - text: Created by me
+      - generic:
+        - heading "Content Type" [level=6] [ref=e172]
+        - generic [ref=e173]:
+          - link "Article" [ref=e174] [cursor=pointer]:
+            - /url: /v2/posts/published?page_type=Article&ptype=Article&create=article
+            - img [ref=e175]
+            - text: Article
+          - link "Article" [ref=e178] [cursor=pointer]:
+            - /url: /v2/posts/article/create
+            - img [ref=e179]
+        - generic [ref=e181]:
+          - link "Video" [ref=e182] [cursor=pointer]:
+            - /url: /v2/posts/published?page_type=Video&ptype=Video&create=video
+            - img [ref=e183]
+            - text: Video
+          - link "Video" [ref=e187] [cursor=pointer]:
+            - /url: /v2/posts/video/create
+            - img [ref=e188]
+        - generic [ref=e190]:
+          - link "Web Story" [ref=e191] [cursor=pointer]:
+            - /url: /v2/posts/published?page_type=Web Story&ptype=Web Story&create=web-story
+            - img [ref=e192]
+            - text: Web Story
+          - link "Web Story" [ref=e194] [cursor=pointer]:
+            - /url: /v2/posts/web-story/create
+            - img [ref=e195]
+        - generic [ref=e197]:
+          - link "Photo Gallery" [ref=e198] [cursor=pointer]:
+            - /url: /v2/posts/published?page_type=Gallery&ptype=Gallery&create=gallery
+            - img [ref=e199]
+            - text: Photo Gallery
+          - link "Photo Gallery" [ref=e201] [cursor=pointer]:
+            - /url: /v2/posts/gallery/create
+            - img [ref=e202]
+        - generic [ref=e204]:
+          - link "Live Blog" [ref=e205] [cursor=pointer]:
+            - /url: /v2/posts/published?page_type=LiveBlog&ptype=LiveBlog&create=live-blog
+            - img [ref=e206]
+            - text: Live Blog
+          - link "Live Blog" [ref=e212] [cursor=pointer]:
+            - /url: /v2/posts/live-blog/create
+            - img [ref=e213]
+        - generic [ref=e215]:
+          - link "Custom Content" [ref=e216] [cursor=pointer]:
+            - /url: /v2/posts/published?page_type=CustomPage&ptype=CustomPage&create=custom-page
+            - img [ref=e217]
+            - text: Custom Content
+          - button "Create" [ref=e228] [cursor=pointer]:
+            - img [ref=e229]
+      - generic:
+        - generic [ref=e231]:
+          - link "geography" [ref=e232] [cursor=pointer]:
+            - /url: /v2/posts/published/geographies?page_type=geography&create=geography
+            - img [ref=e233]
+            - generic [ref=e236]: geography
+          - link "geography" [ref=e237] [cursor=pointer]:
+            - /url: /v2/posts/entity/geographies/geography/create
+            - img [ref=e238]
+        - generic [ref=e239]:
+          - link "horoscope" [ref=e240] [cursor=pointer]:
+            - /url: /v2/posts/published/horoscopes?page_type=horoscope&create=horoscope
+            - img [ref=e241]
+            - generic [ref=e244]: horoscope
+          - link "horoscope" [ref=e245] [cursor=pointer]:
+            - /url: /v2/posts/entity/horoscopes/horoscope/create
+            - img [ref=e246]
+        - generic [ref=e247]:
+          - link "Horoscope Collection" [ref=e248] [cursor=pointer]:
+            - /url: /v2/posts/published/astrospeak?page_type=Horoscope Collection&create=astrology
+            - img [ref=e249]
+            - generic [ref=e252]: Horoscope Collection
+          - link "Horoscope Collection" [ref=e253] [cursor=pointer]:
+            - /url: /v2/posts/entity/astrospeak/astrology/create
+            - img [ref=e254]
+        - generic [ref=e255]:
+          - link "Breaking News" [ref=e256] [cursor=pointer]:
+            - /url: /v2/posts/published/news_updates?page_type=Breaking News&create=news_update
+            - img [ref=e257]
+            - generic [ref=e260]: Breaking News
+          - link "Breaking News" [ref=e261] [cursor=pointer]:
+            - /url: /v2/posts/entity/news_updates/news_update/create
+            - img [ref=e262]
+        - generic [ref=e263]:
+          - link "Curated Lists" [ref=e264] [cursor=pointer]:
+            - /url: /v2/posts/published/curated_lists?page_type=Curated Lists&create=curated_list
+            - img [ref=e265]
+            - generic [ref=e268]: Curated Lists
+          - link "Curated Lists" [ref=e269] [cursor=pointer]:
+            - /url: /v2/posts/entity/curated_lists/curated_list/create
+            - img [ref=e270]
+        - generic [ref=e271]:
+          - link "Horoscope Collections" [ref=e272] [cursor=pointer]:
+            - /url: /v2/posts/published/astros?page_type=Horoscope Collections&create=astro
+            - img [ref=e273]
+            - generic [ref=e276]: Horoscope Collections
+          - link "Horoscope Collections" [ref=e277] [cursor=pointer]:
+            - /url: /v2/posts/entity/astros/astro/create
+            - img [ref=e278]
+    - main [ref=e4]:
+      - generic [ref=e280]:
+        - button "OdishaTv - Khabar OdishaTv - Khabar" [ref=e281] [cursor=pointer]:
+          - img "OdishaTv - Khabar" [ref=e282]
+          - paragraph [ref=e283]: OdishaTv - Khabar
+        - separator [ref=e284]
+        - generic [ref=e285]:
+          - button "Quick Create" [ref=e286] [cursor=pointer]:
+            - img [ref=e288]
+          - link "configurations" [ref=e290] [cursor=pointer]:
+            - /url: /v2/configurations
+            - img [ref=e291]
+          - button "profile" [ref=e294] [cursor=pointer]:
+            - img [ref=e297]
+          - button "Switch to dark mode" [ref=e301] [cursor=pointer]:
+            - img [ref=e302]
+            - img [ref=e308]
+      - generic [ref=e840]:
+        - navigation [ref=e841]:
+          - list [ref=e842]:
+            - listitem [ref=e843]:
+              - link "Categories" [ref=e845] [cursor=pointer]:
+                - /url: /v2/categories
+            - listitem [ref=e846]: /
+            - listitem [ref=e847]: Add Category
+        - generic [ref=e848]:
+          - heading "Add Category" [level=3] [ref=e849]:
+            - link [ref=e850] [cursor=pointer]:
+              - /url: /v2/categories
+              - img [ref=e851]
+            - generic [ref=e853]: Add Category
+          - button "Save Category" [ref=e855] [cursor=pointer]:
+            - generic [ref=e856]: Save Category
+      - generic [ref=e858]:
+        - generic [ref=e859]:
+          - generic [ref=e861]:
+            - generic "Name" [ref=e863]: Name *
+            - textbox "Name *" [ref=e867]:
+              - /placeholder: Enter Category name
+              - text: PW Test Category 20260518
+          - generic [ref=e869]:
+            - generic "Name in English (Permalink)" [ref=e871]: Name in English (Permalink) *
+            - textbox "Name in English (Permalink) *" [ref=e875]:
+              - /placeholder: Name in English (Permalink)
+              - text: pw-test-category-20260518
+          - generic [ref=e878]:
+            - generic "Content Type" [ref=e880]:
+              - text: Content Type
+              - img "info-circle" [ref=e881]:
+                - img [ref=e882]
+              - text: "*"
+            - generic [ref=e888] [cursor=pointer]:
+              - generic [ref=e889]:
+                - combobox "Content Type info-circle *" [expanded] [active] [ref=e891]:
+                  - listbox:
+                    - option "Custom Page": CustomPage
+                    - option "Live Blog": LiveBlog
+                    - option "geography"
+                - generic: Select Content Type
+              - generic:
+                - img:
+                  - img
+          - generic [ref=e893]:
+            - generic "Category Brand Color" [ref=e895]
+            - generic [ref=e902] [cursor=pointer]: "#000000"
+          - generic [ref=e904]:
+            - generic "Meta Title" [ref=e906]
+            - textbox "Meta Title" [ref=e910]
+          - generic [ref=e911]:
+            - generic [ref=e912]: "Recommended title length: 50-60 characters"
+            - text: "0"
+          - generic [ref=e914]:
+            - generic "Meta Description" [ref=e916]
+            - generic [ref=e920]:
+              - textbox "Meta Description" [ref=e921]
+              - generic:
+                - generic: "0"
+          - generic [ref=e923]: "Recommended description length: 120-160 characters"
+          - generic [ref=e925]:
+            - generic "Content" [ref=e927]
+            - application [ref=e932]:
+              - iframe [ref=e1003]:
+                - generic "Rich Text Area. Press ALT-0 for help." [active] [ref=f5e1]:
+                  - text: Content
+                  - paragraph [ref=f5e2]
+              - generic [ref=e1004]:
+                - generic [ref=e1005]:
+                  - navigation [ref=e1006]:
+                    - button "p" [ref=e1007]
+                  - generic [ref=e1008]: Press ⌥0 for help
+                - generic "Press the Up and Down arrow keys to resize the editor." [ref=e1009]:
+                  - img [ref=e1010]
+          - generic [ref=e1015]:
+            - generic "Parent Category" [ref=e1017]
+            - generic [ref=e1021] [cursor=pointer]:
+              - generic [ref=e1022]:
+                - combobox "Parent Category" [ref=e1024]
+                - generic: Select parent category
+              - generic:
+                - img:
+                  - img
+        - button "+ Add Smart Rules" [ref=e1026] [cursor=pointer]:
+          - generic [ref=e1027]: + Add Smart Rules
+  - iframe [ref=e75]:
+    - generic [ref=f4e1] [cursor=pointer]:
+      - img "Help" [ref=f4e2]
+      - generic [ref=f4e4]: Help
+  - generic [ref=e1033]:
+    - generic "Article" [ref=e1034] [cursor=pointer]:
+      - generic [ref=e1035]: Article
+    - generic "Video" [ref=e1036] [cursor=pointer]:
+      - generic [ref=e1037]: Video
+    - generic "Web Story" [ref=e1038] [cursor=pointer]:
+      - generic [ref=e1039]: Web Story
+    - generic "Gallery" [ref=e1040] [cursor=pointer]:
+      - generic [ref=e1041]: Gallery
+    - generic "Custom Page" [ref=e1042] [cursor=pointer]:
+      - generic [ref=e1043]: Custom Page
+    - generic "Live Blog" [ref=e1044] [cursor=pointer]:
+      - generic [ref=e1045]: Live Blog
+    - generic "geography" [ref=e1046] [cursor=pointer]:
+      - generic [ref=e1047]: geography
+    - generic "horoscope" [ref=e1048] [cursor=pointer]:
+      - generic [ref=e1049]: horoscope
+    - generic "Horoscope Collection" [ref=e1050] [cursor=pointer]:
+      - generic [ref=e1051]: Horoscope Collection
+    - generic "Breaking News" [ref=e1052] [cursor=pointer]:
+      - generic [ref=e1053]: Breaking News

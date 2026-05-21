@@ -1,0 +1,45 @@
+- generic [active] [ref=e1]:
+  - main [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - generic [ref=e7]:
+          - heading "Sign Up for Smart Publishing Power." [level=3] [ref=e8]:
+            - text: Sign Up for Smart Publishing
+            - text: Power.
+          - paragraph [ref=e9]: Join Publive to unlock cutting-edge tools built for content creators. Sign up today and transform how you publish.
+        - img "forgot-password" [ref=e11]
+      - generic [ref=e13]:
+        - img [ref=e15]
+        - heading "Sign In to Publive" [level=3] [ref=e18]
+        - generic [ref=e19]:
+          - button [ref=e20] [cursor=pointer]:
+            - img [ref=e22]
+          - button [ref=e27] [cursor=pointer]:
+            - img [ref=e29]
+          - button [ref=e34] [cursor=pointer]:
+            - img [ref=e36]
+        - generic [ref=e39]: or
+        - generic [ref=e42]:
+          - generic [ref=e44]:
+            - generic "Email Address" [ref=e46]: Email Address *
+            - textbox "Email Address *" [ref=e50]:
+              - /placeholder: Enter email address
+          - generic [ref=e52]:
+            - generic "Password" [ref=e54]: Password *
+            - generic [ref=e58]:
+              - textbox "Password *" [ref=e59]:
+                - /placeholder: Password
+              - img "eye-invisible" [ref=e61] [cursor=pointer]:
+                - img [ref=e62]
+          - generic [ref=e65]:
+            - generic [ref=e67] [cursor=pointer]:
+              - checkbox "Stay signed in" [ref=e69]
+              - generic [ref=e71]: Stay signed in
+            - link "Forgot password?" [ref=e73] [cursor=pointer]:
+              - /url: /v2/forgot-password
+          - button "Sign In" [disabled] [ref=e74]:
+            - generic: Sign In
+  - iframe [ref=e75]:
+    - generic [ref=f4e1] [cursor=pointer]:
+      - img "Help" [ref=f4e2]
+      - generic [ref=f4e4]: Help

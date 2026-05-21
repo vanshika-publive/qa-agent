@@ -1,0 +1,348 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - complementary [ref=e11]:
+      - link "publisher-logo" [ref=e13] [cursor=pointer]:
+        - /url: /v2/home
+        - img "publisher-logo" [ref=e14]
+      - generic [ref=e15]:
+        - link "Home" [ref=e16] [cursor=pointer]:
+          - /url: /v2
+          - img [ref=e17]
+          - paragraph [ref=e20]: Home
+        - generic [ref=e21]:
+          - paragraph [ref=e23]: Content Creation
+          - generic [ref=e24]:
+            - link "Posts" [ref=e25] [cursor=pointer]:
+              - /url: /v2/posts/published?content=true
+              - img [ref=e26]
+              - paragraph [ref=e29]: Posts
+              - img [ref=e31]
+            - link "Featured Posts" [ref=e33] [cursor=pointer]:
+              - /url: /v2/posts/featured
+              - img [ref=e34]
+              - paragraph [ref=e36]: Featured Posts
+            - link "Media Library" [ref=e37] [cursor=pointer]:
+              - /url: /v2/media
+              - img [ref=e38]
+              - paragraph [ref=e43]: Media Library
+            - link "Categories" [ref=e44] [cursor=pointer]:
+              - /url: /v2/categories
+              - img [ref=e45]
+              - paragraph [ref=e49]: Categories
+            - link "Tags" [ref=e50] [cursor=pointer]:
+              - /url: /v2/tags
+              - img [ref=e51]
+              - paragraph [ref=e55]: Tags
+        - button "right Content distribution" [ref=e58] [cursor=pointer]:
+          - img "right" [ref=e60]:
+            - img [ref=e61]
+          - generic [ref=e64]: Content distribution
+        - button "right Content analytics" [ref=e67] [cursor=pointer]:
+          - img "right" [ref=e69]:
+            - img [ref=e70]
+          - generic [ref=e73]: Content analytics
+        - generic [ref=e75]:
+          - link "Team" [ref=e76] [cursor=pointer]:
+            - /url: /v2/team-members
+            - img [ref=e77]
+            - paragraph [ref=e82]: Team
+          - link "Configuration" [ref=e83] [cursor=pointer]:
+            - /url: /v2/configurations
+            - img [ref=e84]
+            - paragraph [ref=e85]: Configuration
+          - link "Settings" [ref=e86] [cursor=pointer]:
+            - /url: /v2/settings
+            - img [ref=e87]
+            - paragraph [ref=e90]: Settings
+      - generic [ref=e92]:
+        - button "Collapse" [ref=e93] [cursor=pointer]:
+          - img [ref=e94]
+        - link "View Website" [ref=e96] [cursor=pointer]:
+          - /url: https://otv-khabar-beta.publive.io
+          - img [ref=e97]
+          - paragraph [ref=e101]: View Website
+    - generic:
+      - link "Published" [ref=e102] [cursor=pointer]:
+        - /url: /v2/posts/published?content=true
+        - text: All Posts
+      - generic:
+        - heading "Private View" [level=6] [ref=e103]
+        - link "Created by me" [ref=e104] [cursor=pointer]:
+          - /url: /v2/posts/published?pvt=true&mid=53429&mname=Vanshika
+          - text: Created by me
+      - generic:
+        - heading "Content Type" [level=6] [ref=e106]
+        - generic [ref=e107]:
+          - link "Article" [ref=e108] [cursor=pointer]:
+            - /url: /v2/posts/published?page_type=Article&ptype=Article&create=article
+            - img [ref=e109]
+            - text: Article
+          - link "Article" [ref=e112] [cursor=pointer]:
+            - /url: /v2/posts/article/create
+            - img [ref=e113]
+        - generic [ref=e115]:
+          - link "Video" [ref=e116] [cursor=pointer]:
+            - /url: /v2/posts/published?page_type=Video&ptype=Video&create=video
+            - img [ref=e117]
+            - text: Video
+          - link "Video" [ref=e121] [cursor=pointer]:
+            - /url: /v2/posts/video/create
+            - img [ref=e122]
+        - generic [ref=e124]:
+          - link "Web Story" [ref=e125] [cursor=pointer]:
+            - /url: /v2/posts/published?page_type=Web Story&ptype=Web Story&create=web-story
+            - img [ref=e126]
+            - text: Web Story
+          - link "Web Story" [ref=e128] [cursor=pointer]:
+            - /url: /v2/posts/web-story/create
+            - img [ref=e129]
+        - generic [ref=e131]:
+          - link "Photo Gallery" [ref=e132] [cursor=pointer]:
+            - /url: /v2/posts/published?page_type=Gallery&ptype=Gallery&create=gallery
+            - img [ref=e133]
+            - text: Photo Gallery
+          - link "Photo Gallery" [ref=e135] [cursor=pointer]:
+            - /url: /v2/posts/gallery/create
+            - img [ref=e136]
+        - generic [ref=e138]:
+          - link "Live Blog" [ref=e139] [cursor=pointer]:
+            - /url: /v2/posts/published?page_type=LiveBlog&ptype=LiveBlog&create=live-blog
+            - img [ref=e140]
+            - text: Live Blog
+          - link "Live Blog" [ref=e146] [cursor=pointer]:
+            - /url: /v2/posts/live-blog/create
+            - img [ref=e147]
+        - generic [ref=e149]:
+          - link "Custom Content" [ref=e150] [cursor=pointer]:
+            - /url: /v2/posts/published?page_type=CustomPage&ptype=CustomPage&create=custom-page
+            - img [ref=e151]
+            - text: Custom Content
+          - button "Create" [ref=e162] [cursor=pointer]:
+            - img [ref=e163]
+      - generic:
+        - generic [ref=e165]:
+          - link "geography" [ref=e166] [cursor=pointer]:
+            - /url: /v2/posts/published/geographies?page_type=geography&create=geography
+            - img [ref=e167]
+            - generic [ref=e170]: geography
+          - link "geography" [ref=e171] [cursor=pointer]:
+            - /url: /v2/posts/entity/geographies/geography/create
+            - img [ref=e172]
+        - generic [ref=e173]:
+          - link "horoscope" [ref=e174] [cursor=pointer]:
+            - /url: /v2/posts/published/horoscopes?page_type=horoscope&create=horoscope
+            - img [ref=e175]
+            - generic [ref=e178]: horoscope
+          - link "horoscope" [ref=e179] [cursor=pointer]:
+            - /url: /v2/posts/entity/horoscopes/horoscope/create
+            - img [ref=e180]
+        - generic [ref=e181]:
+          - link "Horoscope Collection" [ref=e182] [cursor=pointer]:
+            - /url: /v2/posts/published/astrospeak?page_type=Horoscope Collection&create=astrology
+            - img [ref=e183]
+            - generic [ref=e186]: Horoscope Collection
+          - link "Horoscope Collection" [ref=e187] [cursor=pointer]:
+            - /url: /v2/posts/entity/astrospeak/astrology/create
+            - img [ref=e188]
+        - generic [ref=e189]:
+          - link "Breaking News" [ref=e190] [cursor=pointer]:
+            - /url: /v2/posts/published/news_updates?page_type=Breaking News&create=news_update
+            - img [ref=e191]
+            - generic [ref=e194]: Breaking News
+          - link "Breaking News" [ref=e195] [cursor=pointer]:
+            - /url: /v2/posts/entity/news_updates/news_update/create
+            - img [ref=e196]
+        - generic [ref=e197]:
+          - link "Curated Lists" [ref=e198] [cursor=pointer]:
+            - /url: /v2/posts/published/curated_lists?page_type=Curated Lists&create=curated_list
+            - img [ref=e199]
+            - generic [ref=e202]: Curated Lists
+          - link "Curated Lists" [ref=e203] [cursor=pointer]:
+            - /url: /v2/posts/entity/curated_lists/curated_list/create
+            - img [ref=e204]
+        - generic [ref=e205]:
+          - link "Horoscope Collections" [ref=e206] [cursor=pointer]:
+            - /url: /v2/posts/published/astros?page_type=Horoscope Collections&create=astro
+            - img [ref=e207]
+            - generic [ref=e210]: Horoscope Collections
+          - link "Horoscope Collections" [ref=e211] [cursor=pointer]:
+            - /url: /v2/posts/entity/astros/astro/create
+            - img [ref=e212]
+    - main [ref=e213]:
+      - generic [ref=e215]:
+        - button "OdishaTv - Khabar OdishaTv - Khabar" [ref=e216] [cursor=pointer]:
+          - img "OdishaTv - Khabar" [ref=e217]
+          - paragraph [ref=e218]: OdishaTv - Khabar
+        - separator [ref=e219]
+        - generic [ref=e220]:
+          - button "Quick Create" [ref=e221] [cursor=pointer]:
+            - img [ref=e223]
+          - link "configurations" [ref=e225] [cursor=pointer]:
+            - /url: /v2/configurations
+            - img [ref=e226]
+          - button "profile" [ref=e229] [cursor=pointer]:
+            - img [ref=e232]
+          - button "Switch to dark mode" [ref=e236] [cursor=pointer]:
+            - img [ref=e237]
+            - img [ref=e243]
+      - generic [ref=e428]:
+        - heading "Tags" [level=3] [ref=e429]:
+          - generic [ref=e430]: Tags
+        - link "Add Tag" [ref=e432] [cursor=pointer]:
+          - /url: /v2/tags/create
+          - button "Add Tag" [ref=e433]:
+            - generic [ref=e434]: Add Tag
+      - generic [ref=e436]:
+        - generic [ref=e439]:
+          - textbox "Search Tag" [ref=e440]
+          - button [ref=e441] [cursor=pointer]:
+            - img [ref=e443]
+        - generic [ref=e449]:
+          - table [ref=e453]:
+            - rowgroup [ref=e455]:
+              - row "ID Name Slug Actions" [ref=e456]:
+                - columnheader "ID" [ref=e457]
+                - columnheader "Name" [ref=e458]
+                - columnheader "Slug" [ref=e459]
+                - columnheader "Actions" [ref=e460]
+            - rowgroup [ref=e461]:
+              - row "1 edited the tag and changed name pw-test-tag-1779108728995" [ref=e462]:
+                - cell "1" [ref=e463]
+                - cell "edited the tag and changed name" [ref=e464]
+                - cell "pw-test-tag-1779108728995" [ref=e465]
+                - cell [ref=e466]:
+                  - generic [ref=e467]:
+                    - link [ref=e468] [cursor=pointer]:
+                      - /url: /v2/tags/edit/6059429
+                      - img [ref=e469]
+                    - button "Delete" [ref=e472] [cursor=pointer]:
+                      - img [ref=e474]
+              - row "2 PW Test Tag 20260518 pw-test-tag-20260518" [ref=e477]:
+                - cell "2" [ref=e478]
+                - cell "PW Test Tag 20260518" [ref=e479]
+                - cell "pw-test-tag-20260518" [ref=e480]
+                - cell [ref=e481]:
+                  - generic [ref=e482]:
+                    - link [ref=e483] [cursor=pointer]:
+                      - /url: /v2/tags/edit/6059428
+                      - img [ref=e484]
+                    - button "Delete" [ref=e487] [cursor=pointer]:
+                      - img [ref=e489]
+              - row "3 positive-thought-vs-negative-thought positive-thought-vs-negative-thought" [ref=e492]:
+                - cell "3" [ref=e493]
+                - cell "positive-thought-vs-negative-thought" [ref=e494]
+                - cell "positive-thought-vs-negative-thought" [ref=e495]
+                - cell [ref=e496]:
+                  - generic [ref=e497]:
+                    - link [ref=e498] [cursor=pointer]:
+                      - /url: /v2/tags/edit/4834836
+                      - img [ref=e499]
+                    - button "Delete" [ref=e502] [cursor=pointer]:
+                      - img [ref=e504]
+              - row "4 sarbe-bhabantu-sukhinaha-ep-2513 sarbe-bhabantu-sukhinaha-ep-2513" [ref=e507]:
+                - cell "4" [ref=e508]
+                - cell "sarbe-bhabantu-sukhinaha-ep-2513" [ref=e509]
+                - cell "sarbe-bhabantu-sukhinaha-ep-2513" [ref=e510]
+                - cell [ref=e511]:
+                  - generic [ref=e512]:
+                    - link [ref=e513] [cursor=pointer]:
+                      - /url: /v2/tags/edit/4834835
+                      - img [ref=e514]
+                    - button "Delete" [ref=e517] [cursor=pointer]:
+                      - img [ref=e519]
+              - row "5 healthy-tips-odia healthy-tips-odia" [ref=e522]:
+                - cell "5" [ref=e523]
+                - cell "healthy-tips-odia" [ref=e524]
+                - cell "healthy-tips-odia" [ref=e525]
+                - cell [ref=e526]:
+                  - generic [ref=e527]:
+                    - link [ref=e528] [cursor=pointer]:
+                      - /url: /v2/tags/edit/4834750
+                      - img [ref=e529]
+                    - button "Delete" [ref=e532] [cursor=pointer]:
+                      - img [ref=e534]
+              - row "6 sarbe-bhabantu-sukhinaha-ep-2440 sarbe-bhabantu-sukhinaha-ep-2440" [ref=e537]:
+                - cell "6" [ref=e538]
+                - cell "sarbe-bhabantu-sukhinaha-ep-2440" [ref=e539]
+                - cell "sarbe-bhabantu-sukhinaha-ep-2440" [ref=e540]
+                - cell [ref=e541]:
+                  - generic [ref=e542]:
+                    - link [ref=e543] [cursor=pointer]:
+                      - /url: /v2/tags/edit/4834722
+                      - img [ref=e544]
+                    - button "Delete" [ref=e547] [cursor=pointer]:
+                      - img [ref=e549]
+              - row "7 talk-on-joint-family talk-on-joint-family" [ref=e552]:
+                - cell "7" [ref=e553]
+                - cell "talk-on-joint-family" [ref=e554]
+                - cell "talk-on-joint-family" [ref=e555]
+                - cell [ref=e556]:
+                  - generic [ref=e557]:
+                    - link [ref=e558] [cursor=pointer]:
+                      - /url: /v2/tags/edit/4834697
+                      - img [ref=e559]
+                    - button "Delete" [ref=e562] [cursor=pointer]:
+                      - img [ref=e564]
+              - row "8 sarbe-bhabantu-sukhinaha-ep-2464 sarbe-bhabantu-sukhinaha-ep-2464" [ref=e567]:
+                - cell "8" [ref=e568]
+                - cell "sarbe-bhabantu-sukhinaha-ep-2464" [ref=e569]
+                - cell "sarbe-bhabantu-sukhinaha-ep-2464" [ref=e570]
+                - cell [ref=e571]:
+                  - generic [ref=e572]:
+                    - link [ref=e573] [cursor=pointer]:
+                      - /url: /v2/tags/edit/4834694
+                      - img [ref=e574]
+                    - button "Delete" [ref=e577] [cursor=pointer]:
+                      - img [ref=e579]
+              - row "9 bhalu-bhaina-comedy bhalu-bhaina-comedy" [ref=e582]:
+                - cell "9" [ref=e583]
+                - cell "bhalu-bhaina-comedy" [ref=e584]
+                - cell "bhalu-bhaina-comedy" [ref=e585]
+                - cell [ref=e586]:
+                  - generic [ref=e587]:
+                    - link [ref=e588] [cursor=pointer]:
+                      - /url: /v2/tags/edit/4834598
+                      - img [ref=e589]
+                    - button "Delete" [ref=e592] [cursor=pointer]:
+                      - img [ref=e594]
+              - row "10 bhalu-bhaina-news-fuse bhalu-bhaina-news-fuse" [ref=e597]:
+                - cell "10" [ref=e598]
+                - cell "bhalu-bhaina-news-fuse" [ref=e599]
+                - cell "bhalu-bhaina-news-fuse" [ref=e600]
+                - cell [ref=e601]:
+                  - generic [ref=e602]:
+                    - link [ref=e603] [cursor=pointer]:
+                      - /url: /v2/tags/edit/4834597
+                      - img [ref=e604]
+                    - button "Delete" [ref=e607] [cursor=pointer]:
+                      - img [ref=e609]
+          - list [ref=e612]:
+            - listitem "Previous Page" [ref=e613]:
+              - button "left" [disabled] [ref=e614]:
+                - img "left" [ref=e615]:
+                  - img [ref=e616]
+            - listitem "1" [ref=e618] [cursor=pointer]:
+              - generic [ref=e619]: "1"
+            - listitem "2" [ref=e620] [cursor=pointer]:
+              - generic [ref=e621]: "2"
+            - listitem "3" [ref=e622] [cursor=pointer]:
+              - generic [ref=e623]: "3"
+            - listitem "Next 3 Pages" [ref=e624] [cursor=pointer]:
+              - generic [ref=e626]:
+                - img "double-right" [ref=e627]:
+                  - img [ref=e628]
+                - generic [ref=e630]: •••
+            - listitem "4006" [ref=e631] [cursor=pointer]:
+              - generic [ref=e632]: "4006"
+            - listitem "Next Page" [ref=e633] [cursor=pointer]:
+              - button "right" [ref=e634]:
+                - img "right" [ref=e635]:
+                  - img [ref=e636]
+  - iframe [ref=e10]:
+    - generic [ref=f26e1] [cursor=pointer]:
+      - img "Help" [ref=f26e2]
+      - generic [ref=f26e4]: Help
+  - generic [ref=e639]:
+    - img "check-circle" [ref=e640]:
+      - img [ref=e641]
+    - text: Tag updated Successfully!

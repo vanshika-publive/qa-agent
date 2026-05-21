@@ -1,0 +1,332 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - complementary [ref=e77]:
+      - link "publisher-logo" [ref=e79] [cursor=pointer]:
+        - /url: /v2/home
+        - img "publisher-logo" [ref=e80]
+      - generic [ref=e81]:
+        - link "Home" [ref=e82] [cursor=pointer]:
+          - /url: /v2
+          - img [ref=e83]
+          - paragraph [ref=e86]: Home
+        - generic [ref=e87]:
+          - paragraph [ref=e89]: Content Creation
+          - generic [ref=e90]:
+            - link "Posts" [ref=e91] [cursor=pointer]:
+              - /url: /v2/posts/published?content=true
+              - img [ref=e92]
+              - paragraph [ref=e95]: Posts
+              - img [ref=e97]
+            - link "Featured Posts" [ref=e99] [cursor=pointer]:
+              - /url: /v2/posts/featured
+              - img [ref=e100]
+              - paragraph [ref=e102]: Featured Posts
+            - link "Media Library" [ref=e103] [cursor=pointer]:
+              - /url: /v2/media
+              - img [ref=e104]
+              - paragraph [ref=e109]: Media Library
+            - link "Categories" [ref=e110] [cursor=pointer]:
+              - /url: /v2/categories
+              - img [ref=e111]
+              - paragraph [ref=e115]: Categories
+            - link "Tags" [ref=e116] [cursor=pointer]:
+              - /url: /v2/tags
+              - img [ref=e117]
+              - paragraph [ref=e121]: Tags
+        - button "right Content distribution" [ref=e124] [cursor=pointer]:
+          - img "right" [ref=e126]:
+            - img [ref=e127]
+          - generic [ref=e130]: Content distribution
+        - button "right Content analytics" [ref=e133] [cursor=pointer]:
+          - img "right" [ref=e135]:
+            - img [ref=e136]
+          - generic [ref=e139]: Content analytics
+        - generic [ref=e141]:
+          - link "Team" [ref=e142] [cursor=pointer]:
+            - /url: /v2/team-members
+            - img [ref=e143]
+            - paragraph [ref=e148]: Team
+          - link "Configuration" [ref=e149] [cursor=pointer]:
+            - /url: /v2/configurations
+            - img [ref=e150]
+            - paragraph [ref=e151]: Configuration
+          - link "Settings" [ref=e152] [cursor=pointer]:
+            - /url: /v2/settings
+            - img [ref=e153]
+            - paragraph [ref=e156]: Settings
+      - generic [ref=e158]:
+        - button "Collapse" [ref=e159] [cursor=pointer]:
+          - img [ref=e160]
+        - link "View Website" [ref=e162] [cursor=pointer]:
+          - /url: https://otv-khabar-beta.publive.io
+          - img [ref=e163]
+          - paragraph [ref=e167]: View Website
+    - generic:
+      - link "Published" [ref=e168] [cursor=pointer]:
+        - /url: /v2/posts/published?content=true
+        - text: All Posts
+      - generic:
+        - heading "Private View" [level=6] [ref=e169]
+        - link "Created by me" [ref=e170] [cursor=pointer]:
+          - /url: /v2/posts/published?pvt=true&mid=53429&mname=Vanshika
+          - text: Created by me
+      - generic:
+        - heading "Content Type" [level=6] [ref=e172]
+        - generic [ref=e173]:
+          - link "Article" [ref=e174] [cursor=pointer]:
+            - /url: /v2/posts/published?page_type=Article&ptype=Article&create=article
+            - img [ref=e175]
+            - text: Article
+          - link "Article" [ref=e178] [cursor=pointer]:
+            - /url: /v2/posts/article/create
+            - img [ref=e179]
+        - generic [ref=e181]:
+          - link "Video" [ref=e182] [cursor=pointer]:
+            - /url: /v2/posts/published?page_type=Video&ptype=Video&create=video
+            - img [ref=e183]
+            - text: Video
+          - link "Video" [ref=e187] [cursor=pointer]:
+            - /url: /v2/posts/video/create
+            - img [ref=e188]
+        - generic [ref=e190]:
+          - link "Web Story" [ref=e191] [cursor=pointer]:
+            - /url: /v2/posts/published?page_type=Web Story&ptype=Web Story&create=web-story
+            - img [ref=e192]
+            - text: Web Story
+          - link "Web Story" [ref=e194] [cursor=pointer]:
+            - /url: /v2/posts/web-story/create
+            - img [ref=e195]
+        - generic [ref=e197]:
+          - link "Photo Gallery" [ref=e198] [cursor=pointer]:
+            - /url: /v2/posts/published?page_type=Gallery&ptype=Gallery&create=gallery
+            - img [ref=e199]
+            - text: Photo Gallery
+          - link "Photo Gallery" [ref=e201] [cursor=pointer]:
+            - /url: /v2/posts/gallery/create
+            - img [ref=e202]
+        - generic [ref=e204]:
+          - link "Live Blog" [ref=e205] [cursor=pointer]:
+            - /url: /v2/posts/published?page_type=LiveBlog&ptype=LiveBlog&create=live-blog
+            - img [ref=e206]
+            - text: Live Blog
+          - link "Live Blog" [ref=e212] [cursor=pointer]:
+            - /url: /v2/posts/live-blog/create
+            - img [ref=e213]
+        - generic [ref=e215]:
+          - link "Custom Content" [ref=e216] [cursor=pointer]:
+            - /url: /v2/posts/published?page_type=CustomPage&ptype=CustomPage&create=custom-page
+            - img [ref=e217]
+            - text: Custom Content
+          - button "Create" [ref=e228] [cursor=pointer]:
+            - img [ref=e229]
+      - generic:
+        - generic [ref=e231]:
+          - link "geography" [ref=e232] [cursor=pointer]:
+            - /url: /v2/posts/published/geographies?page_type=geography&create=geography
+            - img [ref=e233]
+            - generic [ref=e236]: geography
+          - link "geography" [ref=e237] [cursor=pointer]:
+            - /url: /v2/posts/entity/geographies/geography/create
+            - img [ref=e238]
+        - generic [ref=e239]:
+          - link "horoscope" [ref=e240] [cursor=pointer]:
+            - /url: /v2/posts/published/horoscopes?page_type=horoscope&create=horoscope
+            - img [ref=e241]
+            - generic [ref=e244]: horoscope
+          - link "horoscope" [ref=e245] [cursor=pointer]:
+            - /url: /v2/posts/entity/horoscopes/horoscope/create
+            - img [ref=e246]
+        - generic [ref=e247]:
+          - link "Horoscope Collection" [ref=e248] [cursor=pointer]:
+            - /url: /v2/posts/published/astrospeak?page_type=Horoscope Collection&create=astrology
+            - img [ref=e249]
+            - generic [ref=e252]: Horoscope Collection
+          - link "Horoscope Collection" [ref=e253] [cursor=pointer]:
+            - /url: /v2/posts/entity/astrospeak/astrology/create
+            - img [ref=e254]
+        - generic [ref=e255]:
+          - link "Breaking News" [ref=e256] [cursor=pointer]:
+            - /url: /v2/posts/published/news_updates?page_type=Breaking News&create=news_update
+            - img [ref=e257]
+            - generic [ref=e260]: Breaking News
+          - link "Breaking News" [ref=e261] [cursor=pointer]:
+            - /url: /v2/posts/entity/news_updates/news_update/create
+            - img [ref=e262]
+        - generic [ref=e263]:
+          - link "Curated Lists" [ref=e264] [cursor=pointer]:
+            - /url: /v2/posts/published/curated_lists?page_type=Curated Lists&create=curated_list
+            - img [ref=e265]
+            - generic [ref=e268]: Curated Lists
+          - link "Curated Lists" [ref=e269] [cursor=pointer]:
+            - /url: /v2/posts/entity/curated_lists/curated_list/create
+            - img [ref=e270]
+        - generic [ref=e271]:
+          - link "Horoscope Collections" [ref=e272] [cursor=pointer]:
+            - /url: /v2/posts/published/astros?page_type=Horoscope Collections&create=astro
+            - img [ref=e273]
+            - generic [ref=e276]: Horoscope Collections
+          - link "Horoscope Collections" [ref=e277] [cursor=pointer]:
+            - /url: /v2/posts/entity/astros/astro/create
+            - img [ref=e278]
+    - main [ref=e4]:
+      - generic [ref=e280]:
+        - button "OdishaTv - Khabar OdishaTv - Khabar" [ref=e281] [cursor=pointer]:
+          - img "OdishaTv - Khabar" [ref=e282]
+          - paragraph [ref=e283]: OdishaTv - Khabar
+        - separator [ref=e284]
+        - generic [ref=e285]:
+          - button "Quick Create" [ref=e286] [cursor=pointer]:
+            - img [ref=e288]
+          - link "configurations" [ref=e290] [cursor=pointer]:
+            - /url: /v2/configurations
+            - img [ref=e291]
+          - button "profile" [ref=e294] [cursor=pointer]:
+            - img [ref=e297]
+          - button "Switch to dark mode" [ref=e301] [cursor=pointer]:
+            - img [ref=e302]
+            - img [ref=e308]
+      - generic [ref=e310]:
+        - generic [ref=e311]:
+          - generic [ref=e312]: Good Evening, Vanshika
+          - generic [ref=e313]: Monday, May 18, 2026
+        - generic [ref=e316]:
+          - generic [ref=e319]:
+            - generic [ref=e320]:
+              - img [ref=e323]
+              - generic [ref=e326]:
+                - heading "Content Velocity" [level=3] [ref=e327]:
+                  - generic [ref=e328]: Content Velocity
+                - paragraph [ref=e329]: Last 30 Days
+            - generic [ref=e330]:
+              - generic [ref=e331]: 1 Post
+              - generic [ref=e332]:
+                - img [ref=e333]
+                - generic [ref=e335]: 100.00%
+          - generic [ref=e338]:
+            - generic [ref=e339]:
+              - img [ref=e342]
+              - generic [ref=e345]:
+                - heading "Average Time To Publish" [level=3] [ref=e346]:
+                  - generic [ref=e347]: Average Time To Publish
+                - paragraph [ref=e348]: Last 30 Days
+            - generic [ref=e349]:
+              - generic [ref=e350]: 1m 19s
+              - generic [ref=e351]:
+                - img [ref=e352]
+                - generic [ref=e354]: 100.00%
+        - generic [ref=e355]:
+          - heading "Quick Actions" [level=4] [ref=e356]
+          - generic [ref=e357] [cursor=pointer]:
+            - link "Manage Team Members" [ref=e359]:
+              - /url: /v2/team-members
+              - img [ref=e361]
+              - text: Manage Team Members
+            - link "Add Team Member" [ref=e367]:
+              - /url: /v2/team-members/create
+              - img [ref=e369]
+              - generic [ref=e372]: Add Team Member
+            - link "Create Category" [ref=e374]:
+              - /url: /v2/categories/new
+              - img [ref=e376]
+              - generic [ref=e380]: Create Category
+            - link "Create Tag" [ref=e382]:
+              - /url: /v2/tags/create
+              - img [ref=e384]
+              - generic [ref=e388]: Create Tag
+            - link "Check Log Activity" [ref=e390]:
+              - /url: /v2/configurations/activity-logs
+              - img [ref=e392]
+              - generic [ref=e398]: Check Log Activity
+        - generic [ref=e400]:
+          - tablist [ref=e401]:
+            - generic [ref=e403]:
+              - tab "announcements" [ref=e405] [cursor=pointer]
+              - tab "product updates 5" [selected] [ref=e407] [cursor=pointer]:
+                - generic [ref=e408]:
+                  - text: product updates
+                  - superscript [ref=e409]:
+                    - generic [ref=e411]: "5"
+              - tab "resources 1" [ref=e413] [cursor=pointer]:
+                - generic [ref=e414]:
+                  - text: resources
+                  - superscript [ref=e415]:
+                    - generic [ref=e417]: "1"
+          - tabpanel "product updates 5" [ref=e420]:
+            - generic [ref=e422]:
+              - generic [ref=e423]:
+                - generic [ref=e424]:
+                  - img [ref=e427] [cursor=pointer]
+                  - generic [ref=e428]:
+                    - heading "Manage Your Invoices- Easy and Simple!" [level=3] [ref=e430] [cursor=pointer]
+                    - generic [ref=e432]:
+                      - img [ref=e433]
+                      - generic [ref=e435]: 1 years ago
+                  - img [ref=e437] [cursor=pointer]
+                - generic [ref=e441]:
+                  - img [ref=e444] [cursor=pointer]
+                  - generic [ref=e445]:
+                    - heading "Manage Your Invoices- Easy and Simple!" [level=3] [ref=e447] [cursor=pointer]
+                    - generic [ref=e449]:
+                      - img [ref=e450]
+                      - generic [ref=e452]: 1 years ago
+                  - img [ref=e454] [cursor=pointer]
+                - generic [ref=e458]:
+                  - link [ref=e460] [cursor=pointer]:
+                    - /url: https://blog.thepublive.com/product-update/transforming-content-creation-with-our-ai-copilot
+                    - img [ref=e461]
+                  - generic [ref=e462]:
+                    - link "Transform The Way You Create Content With Our AI Co-pilot" [ref=e463] [cursor=pointer]:
+                      - /url: https://blog.thepublive.com/product-update/transforming-content-creation-with-our-ai-copilot
+                      - heading "Transform The Way You Create Content With Our AI Co-pilot" [level=3] [ref=e464]
+                    - generic [ref=e465]:
+                      - generic [ref=e466]:
+                        - img [ref=e467]
+                        - generic [ref=e469]: 1 years ago
+                      - link "Read More" [ref=e470] [cursor=pointer]:
+                        - /url: https://blog.thepublive.com/product-update/transforming-content-creation-with-our-ai-copilot
+                        - text: Read More
+                        - img [ref=e471]
+                  - img [ref=e474] [cursor=pointer]
+                - generic [ref=e478]:
+                  - link [ref=e480] [cursor=pointer]:
+                    - /url: https://blog.thepublive.com/product-update/introducing-the-multi-post-newsletter-feature-4705862
+                    - img [ref=e481]
+                  - generic [ref=e482]:
+                    - link "Engage Your Readers With Powerful Newsletters" [ref=e483] [cursor=pointer]:
+                      - /url: https://blog.thepublive.com/product-update/introducing-the-multi-post-newsletter-feature-4705862
+                      - heading "Engage Your Readers With Powerful Newsletters" [level=3] [ref=e484]
+                    - generic [ref=e485]:
+                      - generic [ref=e486]:
+                        - img [ref=e487]
+                        - generic [ref=e489]: 1 years ago
+                      - link "Read More" [ref=e490] [cursor=pointer]:
+                        - /url: https://blog.thepublive.com/product-update/introducing-the-multi-post-newsletter-feature-4705862
+                        - text: Read More
+                        - img [ref=e491]
+                  - img [ref=e494] [cursor=pointer]
+                - generic [ref=e498]:
+                  - link [ref=e500] [cursor=pointer]:
+                    - /url: https://blog.thepublive.com/product-update/transforming-content-creation-with-our-ai-copilot
+                    - img [ref=e501]
+                  - generic [ref=e502]:
+                    - link "Transform The Way You Create Content With Our AI Co-pilot" [ref=e503] [cursor=pointer]:
+                      - /url: https://blog.thepublive.com/product-update/transforming-content-creation-with-our-ai-copilot
+                      - heading "Transform The Way You Create Content With Our AI Co-pilot" [level=3] [ref=e504]
+                    - generic [ref=e505]:
+                      - generic [ref=e506]:
+                        - img [ref=e507]
+                        - generic [ref=e509]: 1 years ago
+                      - link "Read More" [ref=e510] [cursor=pointer]:
+                        - /url: https://blog.thepublive.com/product-update/transforming-content-creation-with-our-ai-copilot
+                        - text: Read More
+                        - img [ref=e511]
+                  - img [ref=e514] [cursor=pointer]
+              - generic [ref=e518] [cursor=pointer]: ">"
+  - iframe [ref=e75]:
+    - generic [ref=f4e1] [cursor=pointer]:
+      - img "Help" [ref=f4e2]
+      - generic [ref=f4e4]: Help
+  - generic [ref=e520]:
+    - img "check-circle" [ref=e521]:
+      - img [ref=e522]
+    - text: User Logged in successfully!

@@ -1,0 +1,280 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - complementary [ref=e11]:
+      - link "publisher-logo" [ref=e13] [cursor=pointer]:
+        - /url: /v2/home
+        - img "publisher-logo" [ref=e14]
+      - generic [ref=e15]:
+        - link "Home" [ref=e16] [cursor=pointer]:
+          - /url: /v2
+          - img [ref=e17]
+          - paragraph [ref=e20]: Home
+        - generic [ref=e21]:
+          - paragraph [ref=e23]: Content Creation
+          - generic [ref=e24]:
+            - link "Posts" [ref=e25] [cursor=pointer]:
+              - /url: /v2/posts/published?content=true
+              - img [ref=e26]
+              - paragraph [ref=e29]: Posts
+              - img [ref=e31]
+            - link "Featured Posts" [ref=e33] [cursor=pointer]:
+              - /url: /v2/posts/featured
+              - img [ref=e34]
+              - paragraph [ref=e36]: Featured Posts
+            - link "Media Library" [ref=e37] [cursor=pointer]:
+              - /url: /v2/media
+              - img [ref=e38]
+              - paragraph [ref=e43]: Media Library
+            - link "Categories" [ref=e44] [cursor=pointer]:
+              - /url: /v2/categories
+              - img [ref=e45]
+              - paragraph [ref=e49]: Categories
+            - link "Tags" [ref=e50] [cursor=pointer]:
+              - /url: /v2/tags
+              - img [ref=e51]
+              - paragraph [ref=e55]: Tags
+        - button "right Content distribution" [ref=e58] [cursor=pointer]:
+          - img "right" [ref=e60]:
+            - img [ref=e61]
+          - generic [ref=e64]: Content distribution
+        - button "right Content analytics" [ref=e67] [cursor=pointer]:
+          - img "right" [ref=e69]:
+            - img [ref=e70]
+          - generic [ref=e73]: Content analytics
+        - generic [ref=e75]:
+          - link "Team" [ref=e76] [cursor=pointer]:
+            - /url: /v2/team-members
+            - img [ref=e77]
+            - paragraph [ref=e82]: Team
+          - link "Configuration" [ref=e83] [cursor=pointer]:
+            - /url: /v2/configurations
+            - img [ref=e84]
+            - paragraph [ref=e85]: Configuration
+          - link "Settings" [ref=e86] [cursor=pointer]:
+            - /url: /v2/settings
+            - img [ref=e87]
+            - paragraph [ref=e90]: Settings
+      - generic [ref=e92]:
+        - button "Collapse" [ref=e93] [cursor=pointer]:
+          - img [ref=e94]
+        - link "View Website" [ref=e96] [cursor=pointer]:
+          - /url: https://otv-khabar-beta.publive.io
+          - img [ref=e97]
+          - paragraph [ref=e101]: View Website
+    - generic:
+      - link "Published" [ref=e102] [cursor=pointer]:
+        - /url: /v2/posts/published?content=true
+        - text: All Posts
+      - generic:
+        - heading "Private View" [level=6] [ref=e103]
+        - link "Created by me" [ref=e104] [cursor=pointer]:
+          - /url: /v2/posts/published?pvt=true&mid=53429&mname=Vanshika
+          - text: Created by me
+      - generic:
+        - heading "Content Type" [level=6] [ref=e106]
+        - generic [ref=e107]:
+          - link "Article" [ref=e108] [cursor=pointer]:
+            - /url: /v2/posts/published?page_type=Article&ptype=Article&create=article
+            - img [ref=e109]
+            - text: Article
+          - link "Article" [ref=e112] [cursor=pointer]:
+            - /url: /v2/posts/article/create
+            - img [ref=e113]
+        - generic [ref=e115]:
+          - link "Video" [ref=e116] [cursor=pointer]:
+            - /url: /v2/posts/published?page_type=Video&ptype=Video&create=video
+            - img [ref=e117]
+            - text: Video
+          - link "Video" [ref=e121] [cursor=pointer]:
+            - /url: /v2/posts/video/create
+            - img [ref=e122]
+        - generic [ref=e124]:
+          - link "Web Story" [ref=e125] [cursor=pointer]:
+            - /url: /v2/posts/published?page_type=Web Story&ptype=Web Story&create=web-story
+            - img [ref=e126]
+            - text: Web Story
+          - link "Web Story" [ref=e128] [cursor=pointer]:
+            - /url: /v2/posts/web-story/create
+            - img [ref=e129]
+        - generic [ref=e131]:
+          - link "Photo Gallery" [ref=e132] [cursor=pointer]:
+            - /url: /v2/posts/published?page_type=Gallery&ptype=Gallery&create=gallery
+            - img [ref=e133]
+            - text: Photo Gallery
+          - link "Photo Gallery" [ref=e135] [cursor=pointer]:
+            - /url: /v2/posts/gallery/create
+            - img [ref=e136]
+        - generic [ref=e138]:
+          - link "Live Blog" [ref=e139] [cursor=pointer]:
+            - /url: /v2/posts/published?page_type=LiveBlog&ptype=LiveBlog&create=live-blog
+            - img [ref=e140]
+            - text: Live Blog
+          - link "Live Blog" [ref=e146] [cursor=pointer]:
+            - /url: /v2/posts/live-blog/create
+            - img [ref=e147]
+        - generic [ref=e149]:
+          - link "Custom Content" [ref=e150] [cursor=pointer]:
+            - /url: /v2/posts/published?page_type=CustomPage&ptype=CustomPage&create=custom-page
+            - img [ref=e151]
+            - text: Custom Content
+          - button "Create" [ref=e162] [cursor=pointer]:
+            - img [ref=e163]
+      - generic:
+        - generic [ref=e165]:
+          - link "geography" [ref=e166] [cursor=pointer]:
+            - /url: /v2/posts/published/geographies?page_type=geography&create=geography
+            - img [ref=e167]
+            - generic [ref=e170]: geography
+          - link "geography" [ref=e171] [cursor=pointer]:
+            - /url: /v2/posts/entity/geographies/geography/create
+            - img [ref=e172]
+        - generic [ref=e173]:
+          - link "horoscope" [ref=e174] [cursor=pointer]:
+            - /url: /v2/posts/published/horoscopes?page_type=horoscope&create=horoscope
+            - img [ref=e175]
+            - generic [ref=e178]: horoscope
+          - link "horoscope" [ref=e179] [cursor=pointer]:
+            - /url: /v2/posts/entity/horoscopes/horoscope/create
+            - img [ref=e180]
+        - generic [ref=e181]:
+          - link "Horoscope Collection" [ref=e182] [cursor=pointer]:
+            - /url: /v2/posts/published/astrospeak?page_type=Horoscope Collection&create=astrology
+            - img [ref=e183]
+            - generic [ref=e186]: Horoscope Collection
+          - link "Horoscope Collection" [ref=e187] [cursor=pointer]:
+            - /url: /v2/posts/entity/astrospeak/astrology/create
+            - img [ref=e188]
+        - generic [ref=e189]:
+          - link "Breaking News" [ref=e190] [cursor=pointer]:
+            - /url: /v2/posts/published/news_updates?page_type=Breaking News&create=news_update
+            - img [ref=e191]
+            - generic [ref=e194]: Breaking News
+          - link "Breaking News" [ref=e195] [cursor=pointer]:
+            - /url: /v2/posts/entity/news_updates/news_update/create
+            - img [ref=e196]
+        - generic [ref=e197]:
+          - link "Curated Lists" [ref=e198] [cursor=pointer]:
+            - /url: /v2/posts/published/curated_lists?page_type=Curated Lists&create=curated_list
+            - img [ref=e199]
+            - generic [ref=e202]: Curated Lists
+          - link "Curated Lists" [ref=e203] [cursor=pointer]:
+            - /url: /v2/posts/entity/curated_lists/curated_list/create
+            - img [ref=e204]
+        - generic [ref=e205]:
+          - link "Horoscope Collections" [ref=e206] [cursor=pointer]:
+            - /url: /v2/posts/published/astros?page_type=Horoscope Collections&create=astro
+            - img [ref=e207]
+            - generic [ref=e210]: Horoscope Collections
+          - link "Horoscope Collections" [ref=e211] [cursor=pointer]:
+            - /url: /v2/posts/entity/astros/astro/create
+            - img [ref=e212]
+    - main [ref=e213]:
+      - generic [ref=e215]:
+        - button "OdishaTv - Khabar OdishaTv - Khabar" [ref=e216] [cursor=pointer]:
+          - img "OdishaTv - Khabar" [ref=e217]
+          - paragraph [ref=e218]: OdishaTv - Khabar
+        - separator [ref=e219]
+        - generic [ref=e220]:
+          - button "Quick Create" [ref=e221] [cursor=pointer]:
+            - img [ref=e223]
+          - link "configurations" [ref=e225] [cursor=pointer]:
+            - /url: /v2/configurations
+            - img [ref=e226]
+          - button "profile" [ref=e229] [cursor=pointer]:
+            - img [ref=e232]
+          - button "Switch to dark mode" [ref=e236] [cursor=pointer]:
+            - img [ref=e237]
+            - img [ref=e243]
+      - generic [ref=e248]:
+        - navigation [ref=e249]:
+          - list [ref=e250]:
+            - listitem [ref=e251]:
+              - link "Teams" [ref=e253] [cursor=pointer]:
+                - /url: /v2/team-members
+            - listitem [ref=e254]: /
+            - listitem [ref=e255]:
+              - link "Add New Team Member" [ref=e257] [cursor=pointer]:
+                - /url: /v2/team-members/create
+        - generic [ref=e258]:
+          - heading "Create Member" [level=3] [ref=e259]:
+            - link [ref=e260] [cursor=pointer]:
+              - /url: /v2/team-members
+              - img [ref=e261]
+            - generic [ref=e263]: Create Member
+          - generic [ref=e264]:
+            - link "Cancel" [ref=e265] [cursor=pointer]:
+              - /url: /v2/team-members
+              - button "Cancel" [ref=e266]:
+                - generic [ref=e267]: Cancel
+            - button "Save" [ref=e268] [cursor=pointer]:
+              - generic [ref=e269]: Save
+      - generic [ref=e270]:
+        - generic [ref=e271]:
+          - generic [ref=e272]:
+            - generic [ref=e273]: Add new team member
+            - generic [ref=e274]: Enter the below details to add a new team member
+          - separator [ref=e275]
+        - generic [ref=e276]:
+          - generic [ref=e278]:
+            - generic [ref=e281]:
+              - generic "Upload a profile picture" [ref=e283]
+              - button "plus Upload" [ref=e290] [cursor=pointer]:
+                - generic [ref=e291]:
+                  - img "plus" [ref=e292]:
+                    - img [ref=e293]
+                  - generic [ref=e296]: Upload
+            - generic [ref=e297]:
+              - generic [ref=e298]:
+                - generic [ref=e299]:
+                  - generic [ref=e301]:
+                    - generic "Email" [ref=e303]: Email *
+                    - textbox "Email *" [ref=e307]:
+                      - /placeholder: Enter Email
+                      - text: doraemon@thepublive.com
+                  - generic [ref=e309]:
+                    - generic "Name" [ref=e311]: Name *
+                    - textbox "Name *" [ref=e315]:
+                      - /placeholder: Enter Name
+                      - text: doraemon
+                - generic [ref=e319]:
+                  - generic "Role" [ref=e321]:
+                    - text: Role
+                    - img "info-circle" [ref=e322]:
+                      - img [ref=e323]
+                    - text: "*"
+                  - generic [ref=e329] [cursor=pointer]:
+                    - generic: Editor
+                    - generic [ref=e330]:
+                      - combobox "Role info-circle *" [active] [ref=e332]
+                      - generic [ref=e405]: Editor
+                    - generic:
+                      - img:
+                        - img
+              - generic [ref=e335]:
+                - generic "Slug" [ref=e337]:
+                  - text: Slug
+                  - img "info-circle" [ref=e338]:
+                    - img [ref=e339]
+                  - text: "*"
+                - textbox "Slug info-circle *" [ref=e345]:
+                  - /placeholder: Enter Slug
+                  - text: doraemon
+          - generic [ref=e346]:
+            - generic [ref=e347]:
+              - generic [ref=e348]:
+                - generic [ref=e349]:
+                  - heading "Additional Details" [level=3] [ref=e350]
+                  - paragraph [ref=e351]: Personalize team profiles with key info and social links for better visibility.
+                - button [ref=e353] [cursor=pointer]:
+                  - img [ref=e355]
+              - generic: "*"
+            - generic [ref=e358]:
+              - generic [ref=e359]:
+                - heading "Security" [level=3] [ref=e360]
+                - paragraph [ref=e361]: Control how you sign in and keep your account secure.
+              - button [ref=e363] [cursor=pointer]:
+                - img [ref=e365]
+  - iframe [ref=e10]:
+    - generic [ref=f19e1] [cursor=pointer]:
+      - img "Help" [ref=f19e2]
+      - generic [ref=f19e4]: Help

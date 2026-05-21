@@ -1,0 +1,7 @@
+[     469ms] [WARNING] The following deprecated features are currently enabled and have been removed in TinyMCE 7.0. These features will no longer work and should be removed from the TinyMCE configuration. See https://www.tiny.cloud/docs/tinymce/7/migration-from-6x/ for more information.
+
+Options:
+- template_cdate_format
+- template_mdate_format
+- templates @ https://betadashboard.thepublive.com/v2/public/tinymce/tinymce.min.js:335
+[     589ms] [WARNING] TinyMCE is running in evaluation mode. Provide a valid license key or add license_key: 'gpl' to the init config to agree to the open source license terms. Read more at https://www.tiny.cloud/license-key/ @ https://betadashboard.thepublive.com/v2/public/tinymce/tinymce.min.js:335
